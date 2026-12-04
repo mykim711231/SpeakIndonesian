@@ -1,24 +1,27 @@
 # 인도네시아어 단어장 · D
 
-단어 수: 181
+단어 수: 217
 
 ### daerah | /daˈerah/
 - 품사: 명사
 - 뜻:
   1. 지역
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol3-15 / 기본 대화 1
+  - vol3-15 / 주요 단어
+- 상태: draft
 
 ### daftar | /ˈdaftar/
 - 품사: 동사
 - 뜻:
   1. 등록하다
   2. 신청하다
-- 상태: draft
-- 출처: 10곳
+- 출처: 13곳
   - vol1-18 / 응용 대화 1
+  - vol3-03 / 묶음 단어 2
   - vol3-04 / 기본 대화 1
+  - vol3-04 / 주요 단어
+  - vol3-06 / 묶음 단어 1
   - vol4-03 / 응용 대화 1
   - vol5-04 / 응용 대화 1
   - vol5-06 / 기본 대화 1
@@ -27,43 +30,57 @@
   - vol5-15 / 기본 대화 1
   - vol7-09 / 기본 대화 1
   - vol8-07 / 응용 대화 1
+- 상태: draft
+
+### daftar hadir | [ˈdaftar ˈhadɪr]
+- 품사: 명사구
+- 뜻:
+  1. 출석부·참석자 명단
+- 출처: 1곳
+  - vol4-02 / 묶음 단어 1
+- 상태: draft
+
+### daftar pertanyaan | [ˈdaftar pərˈtanjaan]
+- 품사: 구
+- 뜻:
+  1. 질문 목록
+- 출처: 1곳
+  - vol8-07 / 묶음 단어 1
+- 상태: draft
 
 ### daftarkan | /dafˈtarkan/
 - 품사: 동사
 - 뜻:
   1. 등록하다
   2. 신청하다
-- 원형: daftar
-- 상태: draft
 - 출처: 1곳
   - vol3-05 / 응용 대화 1
+- 상태: draft
 
 ### dahulu | /daˈhulu/
 - 품사: 부사
 - 뜻:
   1. 먼저
   2. 예전에
-- 상태: draft
 - 출처: 1곳
   - vol6-01 / 기본 대화 1
+- 상태: draft
 
 ### dahulukan | /dahuˈlukan/
 - 품사: 동사
 - 뜻:
   1. 우선하다
   2. 먼저 하다
-- 원형: dahulu
-- 상태: draft
 - 출처: 2곳
   - vol4-04 / 기본 대화 1
   - vol5-06 / 기본 대화 1
+- 상태: draft
 
 ### dalam | /ˈdalam/
 - 품사: 전치사
 - 뜻:
   1. ~안에
   2. ~에서
-- 상태: draft
 - 출처: 28곳
   - vol1-02 / 기본 대화 1
   - vol1-11 / 응용 대화 1
@@ -93,33 +110,45 @@
   - vol8-12 / 기본 대화 1
   - vol8-13 / 기본 대화 1
   - vol8-18 / 기본 대화 1
+- 상태: draft
+
+### damai | [ˈdamai]
+- 품사: 형용사
+- 뜻:
+  1. 평화로운
+- 출처: 2곳
+  - vol3-19 / 주요 단어
+  - vol7-03 / 묶음 단어 1
+- 상태: draft
 
 ### dampak | /ˈdampak/
 - 품사: 명사
 - 뜻:
   1. 영향
-- 상태: draft
-- 출처: 3곳
+- 출처: 7곳
+  - vol4-07 / 주요 단어
   - vol4-15 / 기본 대화 1
+  - vol4-15 / 주요 단어
   - vol5-02 / 응용 대화 1
+  - vol5-02 / 주요 단어
+  - vol5-18 / 주요 단어
   - vol8-04 / 응용 대화 1
+- 상태: draft
 
 ### dampaknya | /damˈpakɲa/
 - 품사: 명사
 - 뜻:
   1. 영향
-- 원형: dampak
-- 상태: draft
 - 출처: 2곳
   - vol4-07 / 기본 대화 1
   - vol8-07 / 기본 대화 1
+- 상태: draft
 
 ### dan | /dan/
 - 품사: 접속사
 - 뜻:
   1. 그리고
   2. ~와
-- 상태: draft
 - 출처: 171곳
   - vol1-01 / 기본 대화 1
   - vol1-02 / 기본 대화 1
@@ -292,15 +321,35 @@
   - vol8-19 / 기본 대화 1
   - vol8-20 / 기본 대화 1
   - vol8-20 / 응용 대화 1
+- 상태: draft
 
 ### dana | /ˈdana/
 - 품사: 명사
 - 뜻:
   1. 자금
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
+  - vol5-13 / 묶음 단어 1
   - vol7-16 / 응용 대화 1
   - vol8-05 / 기본 대화 1
+- 상태: draft
+
+### dana cadangan | [ˈdana tʃaˈdaŋan]
+- 품사: 명사
+- 뜻:
+  1. 예비 기금
+- 출처: 2곳
+  - vol6-18 / 묶음 단어 1
+  - vol8-05 / 주요 단어
+- 상태: draft
+
+### danau | [ˈdanau]
+- 품사: 명사
+- 뜻:
+  1. 호수
+- 출처: 2곳
+  - vol1-12 / 묶음 단어 1
+  - vol1-19 / 묶음 단어 1
+- 상태: draft
 
 ### dapat | /ˈdapat/
 - 품사: 동사
@@ -308,7 +357,6 @@
   1. 얻다
   2. 받다
   3. ~할 수 있다
-- 상태: draft
 - 출처: 9곳
   - vol1-05 / 기본 대화 1
   - vol3-05 / 응용 대화 1
@@ -319,31 +367,48 @@
   - vol6-13 / 기본 대화 1
   - vol6-19 / 응용 대화 1
   - vol8-02 / 응용 대화 1
+- 상태: draft
+
+### dapat disimpulkan | [ˈdapat disimˈpulkan]
+- 품사: 구
+- 뜻:
+  1. 결론지을 수 있습니다
+- 출처: 2곳
+  - vol8-10 / 묶음 단어 2
+  - vol8-15 / 묶음 단어 2
+- 상태: draft
+
+### dapat diverifikasi | [ˈdapat divɛrifiˈkasi]
+- 품사: 구
+- 뜻:
+  1. 검증 가능하다
+- 출처: 1곳
+  - vol8-05 / 묶음 단어 2
+- 상태: draft
 
 ### dapatkan | /daˈpatkan/
 - 품사: 동사
 - 뜻:
   1. 얻다
   2. 획득하다
-- 원형: dapat
-- 상태: draft
 - 출처: 1곳
   - vol4-03 / 응용 대화 1
+- 상태: draft
 
 ### dapur | /ˈdapur/
 - 품사: 명사
 - 뜻:
   1. 부엌
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
+  - vol3-01 / 묶음 단어 1
   - vol3-02 / 응용 대화 1
+- 상태: draft
 
 ### dari | /ˈdari/
 - 품사: 전치사
 - 뜻:
   1. ~로부터
   2. ~의
-- 상태: draft
 - 출처: 70곳
   - vol1-03 / 기본 대화 1
   - vol1-04 / 기본 대화 1
@@ -415,30 +480,33 @@
   - vol8-06 / 응용 대화 1
   - vol8-13 / 응용 대화 1
   - vol8-15 / 기본 대화 1
+- 상태: draft
 
 ### daring | /ˈdariŋ/
 - 품사: 형용사
 - 뜻:
   1. 온라인
-- 상태: draft
-- 출처: 5곳
+- 출처: 6곳
   - vol4-14 / 응용 대화 1
   - vol4-16 / 기본 대화 1
+  - vol4-16 / 주요 단어
   - vol6-10 / 응용 대화 1
   - vol8-01 / 응용 대화 1
   - vol8-09 / 기본 대화 1
+- 상태: draft
 
 ### darurat | /daˈrurat/
 - 품사: 명사
 - 뜻:
   1. 비상
   2. 긴급
-- 상태: draft
-- 출처: 4곳
+- 출처: 5곳
   - vol2-13 / 응용 대화 1
   - vol5-01 / 응용 대화 1
+  - vol5-17 / 묶음 단어 1
   - vol6-08 / 응용 대화 1
   - vol7-16 / 응용 대화 1
+- 상태: draft
 
 ### dasar | /ˈdasar/
 - 품사: 명사
@@ -446,21 +514,51 @@
   1. 기초
   2. 바탕
   3. 근거
-- 상태: draft
 - 출처: 5곳
   - vol1-05 / 기본 대화 1
   - vol2-08 / 기본 대화 1
   - vol3-10 / 응용 대화 1
   - vol6-08 / 응용 대화 1
   - vol8-02 / 응용 대화 1
+- 상태: draft
+
+### dasar argumen | [ˈdasar arˈɡumən]
+- 품사: 구
+- 뜻:
+  1. 논거의 근거
+- 출처: 1곳
+  - vol8-13 / 묶음 단어 1
+- 상태: draft
+
+### dasar bersama | [ˈdasar bərˈsama]
+- 품사: 구
+- 뜻:
+  1. 공통 기반
+- 출처: 1곳
+  - vol7-16 / 묶음 단어 1
+- 상태: draft
+
+### dasar kepercayaan | [ˈdasar kəpərˈtʃajaan]
+- 품사: 명사
+- 뜻:
+  1. 신뢰의 기반
+- 출처: 1곳
+  - vol7-20 / 묶음 단어 1
+- 상태: draft
+
+### dasar keputusan | [ˈdasar kəpuˈtusan]
+- 품사: 구
+- 뜻:
+  1. 결정 근거
+- 출처: 1곳
+  - vol8-15 / 묶음 단어 1
+- 상태: draft
 
 ### data | /ˈdata/
 - 품사: 명사
 - 뜻:
   1. 데이터
-- 어원: data
-- 상태: draft
-- 출처: 26곳
+- 출처: 28곳
   - vol3-04 / 기본 대화 1
   - vol4-04 / 기본 대화 1
   - vol4-04 / 응용 대화 1
@@ -479,6 +577,7 @@
   - vol7-09 / 기본 대화 1
   - vol7-15 / 기본 대화 1
   - vol8-02 / 기본 대화 1
+  - vol8-02 / 주요 단어
   - vol8-05 / 기본 대화 1
   - vol8-07 / 기본 대화 1
   - vol8-07 / 응용 대화 1
@@ -487,14 +586,34 @@
   - vol8-10 / 응용 대화 1
   - vol8-14 / 응용 대화 1
   - vol8-15 / 응용 대화 1
+  - vol8-15 / 주요 단어
+- 상태: draft
+
+### data pendukung | [ˈdata pənˈdukuŋ]
+- 품사: 구
+- 뜻:
+  1. 뒷받침 자료
+- 출처: 4곳
+  - vol8-02 / 묶음 단어 1
+  - vol8-03 / 묶음 단어 1
+  - vol8-07 / 묶음 단어 2
+  - vol8-10 / 묶음 단어 1
+- 상태: draft
+
+### data terbaru | [ˈdata tərˈbaru]
+- 품사: 구
+- 뜻:
+  1. 최신 데이터
+- 출처: 1곳
+  - vol8-02 / 묶음 단어 1
+- 상태: draft
 
 ### datang | /ˈdataŋ/
 - 품사: 동사
 - 뜻:
   1. 오다
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 26곳
+- 출처: 28곳
+  - vol1-02 / 주요 단어
   - vol1-09 / 기본 대화 1
   - vol2-04 / 기본 대화 1
   - vol2-11 / 응용 대화 1
@@ -504,6 +623,7 @@
   - vol3-03 / 기본 대화 1
   - vol3-06 / 응용 대화 1
   - vol3-08 / 기본 대화 1
+  - vol3-08 / 묶음 단어 2
   - vol3-08 / 응용 대화 1
   - vol3-09 / 응용 대화 1
   - vol3-10 / 기본 대화 1
@@ -521,23 +641,37 @@
   - vol6-15 / 응용 대화 1
   - vol7-06 / 기본 대화 1
   - vol7-15 / 기본 대화 1
+- 상태: draft
+
+### datang lebih awal | [ˈdatang ləˈbih ˈawal]
+- 품사: 관용구
+- 뜻:
+  1. 일찍 오다
+- 출처: 1곳
+  - vol3-15 / 묶음 단어 2
+- 상태: draft
+
+### datang untuk | [ˈdatang ˈuntuk]
+- 품사: 표현
+- 뜻:
+  1. ~하기 위해 오다
+- 출처: 1곳
+  - vol2-04 / 묶음 단어 2
+- 상태: draft
 
 ### datangi | /daˈtaŋi/
 - 품사: 동사
 - 뜻:
   1. 방문하다
   2. 찾아가다
-- 원형: datang
-- 상태: draft
 - 출처: 1곳
   - vol7-06 / 응용 대화 1
+- 상태: draft
 
 ### datanya | /daˈtaɲa/
 - 품사: 명사
 - 뜻:
   1. 데이터
-- 원형: data
-- 상태: draft
 - 출처: 6곳
   - vol4-04 / 기본 대화 1
   - vol4-08 / 응용 대화 1
@@ -545,6 +679,15 @@
   - vol5-06 / 응용 대화 1
   - vol5-07 / 응용 대화 1
   - vol8-03 / 응용 대화 1
+- 상태: draft
+
+### daur ulang | [ˈdaur ˈulaŋ]
+- 품사: 명사구
+- 뜻:
+  1. 재활용
+- 출처: 1곳
+  - vol3-07 / 주요 단어
+- 상태: draft
 
 ### daya | /ˈdaja/
 - 품사: 명사
@@ -552,55 +695,64 @@
   1. 힘
   2. 동력
   3. 능력
-- 상태: draft
 - 출처: 3곳
   - vol4-20 / 기본 대화 1
   - vol6-03 / 응용 대화 1
   - vol7-07 / 기본 대화 1
+- 상태: draft
+
+### daya saing | [ˈdaja ˈsaiŋ]
+- 품사: 명사
+- 뜻:
+  1. 경쟁력
+- 출처: 1곳
+  - vol6-14 / 묶음 단어 1
+- 상태: draft
 
 ### debit | /ˈdebit/
 - 품사: 명사
 - 뜻:
   1. 데빗
   2. 출금
-- 상태: draft
 - 출처: 2곳
   - vol1-01 / 응용 대화 1
   - vol3-14 / 기본 대화 1
+- 상태: draft
 
 ### dekat | /dəˈkat/
 - 품사: 형용사
 - 뜻:
   1. 가까운
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 12곳
+- 출처: 15곳
   - vol1-02 / 응용 대화 1
   - vol1-03 / 응용 대화 1
+  - vol1-03 / 주요 단어
   - vol1-04 / 응용 대화 1
   - vol2-01 / 기본 대화 1
+  - vol2-10 / 묶음 단어 2
   - vol2-10 / 응용 대화 1
   - vol2-11 / 응용 대화 1
   - vol2-12 / 응용 대화 1
   - vol2-14 / 기본 대화 1
+  - vol2-14 / 주요 단어
   - vol2-17 / 기본 대화 1
   - vol3-01 / 기본 대화 1
   - vol3-03 / 응용 대화 1
   - vol7-19 / 기본 대화 1
+- 상태: draft
 
 ### dekorasi | /dekoˈrasi/
 - 품사: 명사
 - 뜻:
   1. 장식
-- 상태: draft
 - 출처: 1곳
   - vol7-16 / 응용 대화 1
+- 상태: draft
 
 ### delapan | /dəˈlapan/
 - 품사: 수사
 - 뜻:
   1. 여덟
-- 상태: draft
 - 출처: 9곳
   - vol1-02 / 응용 대화 1
   - vol1-13 / 응용 대화 1
@@ -611,89 +763,105 @@
   - vol3-15 / 응용 대화 1
   - vol5-13 / 응용 대화 1
   - vol8-03 / 응용 대화 1
+- 상태: draft
+
+### delegasi | [dələˈɡasi]
+- 품사: 명사
+- 뜻:
+  1. 위임
+- 출처: 1곳
+  - vol5-16 / 묶음 단어 1
+- 상태: draft
 
 ### deluxe | /deˈluks/
 - 품사: 형용사
 - 뜻:
   1. 고급의
   2. 디럭스
-- 상태: draft
 - 출처: 1곳
   - vol2-07 / 기본 대화 1
+- 상태: draft
 
 ### demam | /dəˈmam/
 - 품사: 명사
 - 뜻:
   1. 열
   2. 발열
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 4곳
+- 출처: 7곳
   - vol1-07 / 기본 대화 1
+  - vol1-07 / 주요 단어
   - vol1-18 / 기본 대화 1
+  - vol1-18 / 묶음 단어 2
   - vol2-19 / 기본 대화 1
   - vol2-19 / 응용 대화 1
+  - vol2-19 / 주요 단어
+- 상태: draft
 
 ### demamnya | /dəˈmamɲa/
 - 품사: 명사
 - 뜻:
   1. 열
   2. 발열
-- 원형: demam
-- 상태: draft
 - 출처: 1곳
   - vol2-19 / 응용 대화 1
+- 상태: draft
 
 ### demi | /dəˈmi/
 - 품사: 전치사
 - 뜻:
   1. ~을 위해
-- 상태: draft
 - 출처: 2곳
   - vol7-08 / 기본 대화 1
   - vol8-03 / 기본 대화 1
+- 상태: draft
 
 ### demonya | /deˈmoɲa/
 - 품사: 명사
 - 뜻:
   1. 시연
   2. 데모
-- 원형: demo
-- 상태: draft
 - 출처: 1곳
   - vol4-02 / 응용 대화 1
+- 상태: draft
 
 ### denda | /[ˈdɛnda]/
 - 품사: 명사
 - 뜻:
   1. 벌금
   2. 연체료
-- 상태: draft
-- 출처: 6곳
+- 출처: 14곳
+  - vol2-13 / 묶음 단어 2
   - vol2-13 / 응용 대화 1
+  - vol2-13 / 주요 단어
+  - vol3-04 / 묶음 단어 2
   - vol3-04 / 응용 대화 1
   - vol4-11 / 응용 대화 1
+  - vol4-11 / 주요 단어
+  - vol6-08 / 묶음 단어 1
   - vol6-11 / 응용 대화 1
+  - vol6-11 / 주요 단어
   - vol6-12 / 기본 대화 1
   - vol6-12 / 응용 대화 1
+  - vol6-12 / 주요 단어
+  - vol6-19 / 묶음 단어 1
+- 상태: draft
 
 ### dendam | /[dənˈdam]/
 - 품사: 명사
 - 뜻:
   1. 원한
   2. 앙갚음
-- 상태: draft
 - 출처: 1곳
   - vol7-18 / 기본 대화 1
+- 상태: draft
 
 ### dendanya | /[dənˈdaɲa]/
 - 품사: 명사
 - 뜻:
   1. 그 벌금
-- 원형: denda
-- 상태: draft
 - 출처: 1곳
   - vol4-11 / 응용 대화 1
+- 상태: draft
 
 ### dengan | /[dəˈŋan]/
 - 품사: 전치사
@@ -701,7 +869,6 @@
   1. ~와/과
   2. ~을 가지고
   3. ~로(수단)
-- 상태: draft
 - 출처: 97곳
   - vol1-08 / 기본 대화 1
   - vol1-09 / 기본 대화 1
@@ -800,44 +967,86 @@
   - vol8-16 / 기본 대화 1
   - vol8-16 / 응용 대화 1
   - vol8-20 / 응용 대화 1
+- 상태: draft
+
+### dengan demikian | [dəˈŋan dəˈmikian]
+- 품사: 구
+- 뜻:
+  1. 따라서
+- 출처: 1곳
+  - vol8-15 / 묶음 단어 2
+- 상태: draft
+
+### dengan kata lain | [dəˈŋan ˈkata ˈlain]
+- 품사: 구
+- 뜻:
+  1. 다시 말해
+- 출처: 2곳
+  - vol8-10 / 묶음 단어 2
+  - vol8-13 / 묶음 단어 2
+- 상태: draft
+
+### dengan senang hati | [dəŋan səˈnaŋ ˈhati]
+- 품사: 표현
+- 뜻:
+  1. 기꺼이
+- 출처: 3곳
+  - vol4-08 / 묶음 단어 2
+  - vol4-11 / 묶음 단어 2
+  - vol7-18 / 묶음 단어 1
+- 상태: draft
+
+### dengan singkat | [dəˈŋan ˈsiŋkat]
+- 품사: 구
+- 뜻:
+  1. 간단히
+- 출처: 1곳
+  - vol8-04 / 묶음 단어 2
+- 상태: draft
+
+### dengan sopan | [dəˈŋan ˈsopan]
+- 품사: 구
+- 뜻:
+  1. 정중하게
+- 출처: 1곳
+  - vol7-17 / 묶음 단어 1
+- 상태: draft
 
 ### dengar | /[dəˈŋar]/
 - 품사: 동사
 - 뜻:
   1. 듣다
-- 상태: draft
 - 출처: 3곳
   - vol3-20 / 기본 대화 1
   - vol7-02 / 기본 대화 1
   - vol7-15 / 기본 대화 1
+- 상태: draft
 
 ### dengarkan | /[dəˈŋarkan]/
 - 품사: 동사
 - 뜻:
   1. 듣다(명령형)
-- 원형: dengar
-- 상태: draft
 - 출처: 4곳
   - vol1-10 / 기본 대화 1
   - vol5-19 / 기본 대화 1
   - vol7-11 / 응용 대화 1
   - vol7-15 / 응용 대화 1
+- 상태: draft
 
 ### denpasar | /[dənˈpasar]/
 - 품사: 고유명사
 - 뜻:
   1. 덴파사르(발리 주도)
-- 상태: draft
 - 출처: 1곳
   - vol2-03 / 기본 대화 1
+- 상태: draft
 
 ### depan | /[dəˈpan]/
 - 품사: 명사
 - 뜻:
   1. 앞
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 43곳
+- 출처: 45곳
+  - vol1-03 / 묶음 단어 1
   - vol1-03 / 응용 대화 1
   - vol1-10 / 응용 대화 1
   - vol1-12 / 기본 대화 1
@@ -846,6 +1055,7 @@
   - vol1-16 / 응용 대화 1
   - vol1-20 / 기본 대화 1
   - vol2-10 / 응용 대화 1
+  - vol2-14 / 묶음 단어 1
   - vol2-14 / 응용 대화 1
   - vol3-01 / 응용 대화 1
   - vol3-11 / 기본 대화 1
@@ -881,76 +1091,89 @@
   - vol8-13 / 응용 대화 1
   - vol8-18 / 기본 대화 1
   - vol8-20 / 기본 대화 1
+- 상태: draft
 
 ### depannya | /[dəˈpaɲa]/
 - 품사: 명사
 - 뜻:
   1. 그 앞
-- 원형: depan
-- 상태: draft
 - 출처: 1곳
   - vol7-20 / 기본 대화 1
+- 상태: draft
 
 ### departemen | /[dəparˈtəmɛn]/
 - 품사: 명사
 - 뜻:
   1. 부서
-- 상태: draft
-- 출처: 3곳
+- 출처: 5곳
   - vol5-03 / 기본 대화 1
+  - vol5-03 / 주요 단어
   - vol5-13 / 기본 대화 1
   - vol5-13 / 응용 대화 1
+  - vol5-13 / 주요 단어
+- 상태: draft
 
 ### deposit | /[deˈposit]/
 - 품사: 명사
 - 뜻:
   1. 보증금
-- 상태: draft
-- 출처: 2곳
+- 출처: 5곳
+  - vol2-13 / 묶음 단어 1
   - vol3-01 / 기본 대화 1
+  - vol3-01 / 묶음 단어 2
   - vol3-20 / 기본 대화 1
+  - vol3-20 / 주요 단어
+- 상태: draft
 
 ### desa | /[dəˈsa]/
 - 품사: 명사
 - 뜻:
   1. 마을
   2. 시골
-- 상태: draft
 - 출처: 1곳
   - vol3-15 / 응용 대화 1
+- 상태: draft
 
 ### desain | /[dəˈsain]/
 - 품사: 명사
 - 뜻:
   1. 디자인
-- 상태: draft
 - 출처: 2곳
   - vol5-14 / 기본 대화 1
   - vol5-16 / 기본 대화 1
+- 상태: draft
 
 ### detail | /[dəˈtail]/
 - 품사: 명사
 - 뜻:
   1. 세부 사항
   2. 상세
-- 상태: draft
 - 출처: 1곳
   - vol5-05 / 기본 대화 1
+- 상태: draft
+
+### detektor logam | [dəˈtɛktɔr ˈloɡam]
+- 품사: 명사구
+- 뜻:
+  1. 금속 탐지기
+- 출처: 1곳
+  - vol2-02 / 묶음 단어 1
+- 상태: draft
 
 ### dewasa | /[dəˈwasa]/
 - 품사: 명사
 - 뜻:
   1. 성인
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol2-15 / 기본 대화 1
+  - vol2-15 / 주요 단어
+- 상태: draft
 
 ### di | /[di]/
 - 품사: 전치사
 - 뜻:
   1. ~에
   2. ~에서
-- 상태: draft
 - 출처: 110곳
   - vol1-01 / 응용 대화 1
   - vol1-02 / 기본 대화 1
@@ -1062,53 +1285,74 @@
   - vol8-09 / 응용 대화 1
   - vol8-12 / 기본 대화 1
   - vol8-12 / 응용 대화 1
+- 상태: draft
+
+### di luar kemampuan | [di ˈluar kəmamˈpuan]
+- 품사: 구
+- 뜻:
+  1. 능력 밖이다
+- 출처: 1곳
+  - vol7-17 / 묶음 단어 1
+- 상태: draft
+
+### di mana | [di ˈmana]
+- 품사: 의문구
+- 뜻:
+  1. 어디에 있습니까
+- 출처: 2곳
+  - vol2-03 / 묶음 단어 2
+  - vol2-04 / 묶음 단어 2
+- 상태: draft
 
 ### dia | /[ˈdia]/
 - 품사: 대명사
 - 뜻:
   1. 그
   2. 그녀
-- 상태: draft
 - 출처: 2곳
   - vol1-09 / 기본 대화 1
   - vol1-09 / 응용 대화 1
+- 상태: draft
 
 ### diabaikan | /[di.aˈbaikan]/
 - 품사: 동사
 - 뜻:
   1. 무시되다
-- 원형: abaikan
-- 상태: draft
 - 출처: 1곳
   - vol7-13 / 기본 대화 1
+- 상태: draft
+
+### diagram batang | [diˈaɡram ˈbataŋ]
+- 품사: 구
+- 뜻:
+  1. 막대그래프
+- 출처: 1곳
+  - vol8-03 / 묶음 단어 1
+- 상태: draft
 
 ### dialihkan | /[di.aˈlihkan]/
 - 품사: 동사
 - 뜻:
   1. 전환되다
   2. 옮겨지다
-- 원형: alihkan
-- 상태: draft
 - 출처: 1곳
   - vol7-10 / 응용 대화 1
+- 상태: draft
 
 ### dialokasikan | /[di.alokaˈsikan]/
 - 품사: 동사
 - 뜻:
   1. 배분되다
   2. 할당되다
-- 원형: alokasikan
-- 상태: draft
 - 출처: 1곳
   - vol7-01 / 기본 대화 1
+- 상태: draft
 
 ### diambil | /[diˈambil]/
 - 품사: 동사
 - 뜻:
   1. 취해지다
   2. 가져가다
-- 원형: ambil
-- 상태: draft
 - 출처: 8곳
   - vol2-05 / 기본 대화 1
   - vol3-07 / 기본 대화 1
@@ -1118,461 +1362,441 @@
   - vol4-06 / 응용 대화 1
   - vol7-15 / 기본 대화 1
   - vol8-02 / 기본 대화 1
+- 상태: draft
+
+### diambil sendiri | [diˈambɪl sənˈdiri]
+- 품사: 표현
+- 뜻:
+  1. 직접 수령하다
+- 출처: 1곳
+  - vol4-06 / 묶음 단어 2
+- 상태: draft
 
 ### dianggap | /[diˈaŋgap]/
 - 품사: 동사
 - 뜻:
   1. 여겨지다
   2. 간주되다
-- 원형: anggap
-- 상태: draft
 - 출처: 1곳
   - vol8-12 / 응용 대화 1
+- 상태: draft
 
 ### diarahkan | /[di.aˈrahkan]/
 - 품사: 동사
 - 뜻:
   1. 향하게 되다
   2. 안내되다
-- 원형: arahkan
-- 상태: draft
 - 출처: 1곳
   - vol7-10 / 기본 대화 1
+- 상태: draft
 
 ### diare | /[diˈare]/
 - 품사: 명사
 - 뜻:
   1. 설사
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
   - vol1-07 / 응용 대화 1
   - vol2-19 / 기본 대화 1
+  - vol2-19 / 주요 단어
+- 상태: draft
 
 ### diatur | /[diˈatur]/
 - 품사: 동사
 - 뜻:
   1. 정리되다
   2. 규제되다
-- 원형: atur
-- 상태: draft
 - 출처: 1곳
   - vol7-14 / 기본 대화 1
+- 상태: draft
 
 ### diaudit | /[diˈaudit]/
 - 품사: 동사
 - 뜻:
   1. 감사받다
-- 원형: audit
-- 상태: draft
 - 출처: 1곳
   - vol8-02 / 기본 대화 1
+- 상태: draft
 
 ### dibaca | /[diˈbatʃa]/
 - 품사: 동사
 - 뜻:
   1. 읽히다
-- 원형: baca
-- 상태: draft
 - 출처: 2곳
   - vol3-16 / 기본 대화 1
   - vol4-09 / 응용 대화 1
+- 상태: draft
 
 ### dibagi | /[diˈbagi]/
 - 품사: 동사
 - 뜻:
   1. 나뉘다
   2. 분배되다
-- 원형: bagi
-- 상태: draft
 - 출처: 2곳
   - vol6-09 / 응용 대화 1
   - vol6-18 / 기본 대화 1
+- 상태: draft
 
 ### dibahas | /[diˈbahas]/
 - 품사: 동사
 - 뜻:
   1. 논의되다
-- 원형: bahas
-- 상태: draft
 - 출처: 2곳
   - vol6-01 / 기본 대화 1
   - vol8-01 / 기본 대화 1
+- 상태: draft
 
 ### dibanding | /[diˈbandiŋ]/
 - 품사: 동사
 - 뜻:
   1. 비교되다
-- 원형: banding
-- 상태: draft
 - 출처: 1곳
   - vol6-14 / 기본 대화 1
+- 상태: draft
 
 ### dibandingkan | /[diˈbandiŋkan]/
 - 품사: 동사
 - 뜻:
   1. 비교되다
-- 원형: bandingkan
-- 상태: draft
 - 출처: 2곳
   - vol8-03 / 응용 대화 1
   - vol8-04 / 응용 대화 1
+- 상태: draft
+
+### dibandingkan dengan | [dibanˈdiŋkan dəˈŋan]
+- 품사: 구
+- 뜻:
+  1. 와 비교해
+- 출처: 1곳
+  - vol8-14 / 묶음 단어 2
+- 상태: draft
 
 ### dibangun | /[diˈbaŋun]/
 - 품사: 동사
 - 뜻:
   1. 지어지다
   2. 건설되다
-- 원형: bangun
-- 상태: draft
 - 출처: 1곳
   - vol7-08 / 기본 대화 1
+- 상태: draft
 
 ### dibantu | /[diˈbantu]/
 - 품사: 동사
 - 뜻:
   1. 도움받다
-- 원형: bantu
-- 상태: draft
 - 출처: 1곳
   - vol4-08 / 기본 대화 1
+- 상태: draft
 
 ### dibatalkan | /[dibaˈtalkan]/
 - 품사: 동사
 - 뜻:
   1. 취소되다
-- 원형: batalkan
-- 상태: draft
 - 출처: 1곳
   - vol7-02 / 기본 대화 1
+- 상태: draft
 
 ### dibawa | /[diˈbawa]/
 - 품사: 동사
 - 뜻:
   1. 가져가다
   2. 데려가다
-- 원형: bawa
-- 상태: draft
 - 출처: 2곳
   - vol1-01 / 응용 대화 1
   - vol2-02 / 기본 대화 1
+- 상태: draft
 
 ### dibawakan | /[dibaˈwakan]/
 - 품사: 동사
 - 뜻:
   1. 가져다 주다
-- 원형: bawakan
-- 상태: draft
 - 출처: 1곳
   - vol3-15 / 응용 대화 1
+- 상태: draft
 
 ### dibayar | /[diˈbayar]/
 - 품사: 동사
 - 뜻:
   1. 지불되다
-- 원형: bayar
-- 상태: draft
 - 출처: 3곳
   - vol2-06 / 응용 대화 1
   - vol3-01 / 기본 대화 1
   - vol6-11 / 응용 대화 1
+- 상태: draft
 
 ### diberikan | /[dibəˈrikan]/
 - 품사: 동사
 - 뜻:
   1. 주어지다
-- 원형: beri
-- 상태: draft
 - 출처: 2곳
   - vol5-16 / 응용 대화 1
   - vol7-03 / 기본 대화 1
+- 상태: draft
 
 ### dibongkar | /[diˈboŋkar]/
 - 품사: 동사
 - 뜻:
   1. 해체되다
-- 원형: bongkar
-- 상태: draft
 - 출처: 1곳
   - vol3-02 / 응용 대화 1
+- 상태: draft
 
 ### dibuang | /[diˈbuaŋ]/
 - 품사: 동사
 - 뜻:
   1. 버려지다
-- 원형: buang
-- 상태: draft
 - 출처: 1곳
   - vol3-07 / 응용 대화 1
+- 상태: draft
 
 ### dibuka | /[diˈbuka]/
 - 품사: 동사
 - 뜻:
   1. 열리다
-- 어원: buka
-- 원형: buka
-- 상태: draft
-- 출처: 3곳
+- 출처: 4곳
   - vol2-08 / 기본 대화 1
+  - vol2-08 / 묶음 단어 2
   - vol3-16 / 응용 대화 1
   - vol8-12 / 기본 대화 1
+- 상태: draft
 
 ### dibungkus | /[diˈbuŋkus]/
 - 품사: 동사
 - 뜻:
   1. 포장되다
-- 원형: bungkus
-- 상태: draft
 - 출처: 1곳
   - vol1-01 / 응용 대화 1
+- 상태: draft
 
 ### dicicil | /[diˈtʃitʃil]/
 - 품사: 동사
 - 뜻:
   1. 할부로 내다
-- 원형: cicil
-- 상태: draft
 - 출처: 1곳
   - vol3-16 / 기본 대화 1
+- 상태: draft
 
 ### dicoba | /[diˈtʃoba]/
 - 품사: 동사
 - 뜻:
   1. 시도되다
-- 원형: coba
-- 상태: draft
 - 출처: 1곳
   - vol1-06 / 기본 대화 1
+- 상태: draft
 
 ### dicuci | /[diˈtʃutʃi]/
 - 품사: 동사
 - 뜻:
   1. 씻기다
   2. 세탁되다
-- 원형: cuci
-- 상태: draft
 - 출처: 1곳
   - vol3-12 / 기본 대화 1
+- 상태: draft
 
 ### didahulukan | /[didahuˈlukan]/
 - 품사: 동사
 - 뜻:
   1. 우선시되다
-- 원형: dahulukan
-- 상태: draft
 - 출처: 1곳
   - vol5-17 / 기본 대화 1
+- 상태: draft
 
 ### didengar | /[diˈdəŋar]/
 - 품사: 동사
 - 뜻:
   1. 들리다
-- 어원: dengar
-- 원형: dengar
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol7-06 / 기본 대화 1
+  - vol7-06 / 주요 단어
+- 상태: draft
 
 ### didukung | /[diˈdukuŋ]/
 - 품사: 동사
 - 뜻:
   1. 지원받다
   2. 지지받다
-- 원형: dukung
-- 상태: draft
 - 출처: 2곳
   - vol8-10 / 기본 대화 1
   - vol8-15 / 기본 대화 1
+- 상태: draft
+
+### diferensiasi | [diferensiˈasi]
+- 품사: 명사
+- 뜻:
+  1. 차별화
+- 출처: 1곳
+  - vol6-14 / 묶음 단어 1
+- 상태: draft
 
 ### digital | /[diˈgital]/
 - 품사: 형용사
 - 뜻:
   1. 디지털의
-- 상태: draft
 - 출처: 3곳
   - vol5-13 / 기본 대화 1
   - vol6-16 / 기본 대화 1
   - vol6-16 / 응용 대화 1
+- 상태: draft
 
 ### dihargai | /[diˈhargai]/
 - 품사: 동사
 - 뜻:
   1. 존중받다
   2. 평가받다
-- 원형: hargai
-- 상태: draft
 - 출처: 2곳
   - vol7-06 / 응용 대화 1
   - vol7-13 / 응용 대화 1
+- 상태: draft
 
 ### dihitung | /[diˈhituŋ]/
 - 품사: 동사
 - 뜻:
   1. 계산되다
-- 원형: hitung
-- 상태: draft
 - 출처: 3곳
   - vol6-12 / 기본 대화 1
   - vol6-12 / 응용 대화 1
   - vol6-17 / 기본 대화 1
+- 상태: draft
 
 ### dihubungi | /[dihuˈbuŋi]/
 - 품사: 동사
 - 뜻:
   1. 연락받다
-- 원형: hubungi
-- 상태: draft
 - 출처: 1곳
   - vol5-09 / 응용 대화 1
+- 상태: draft
 
 ### diikat | /[diˈikat]/
 - 품사: 동사
 - 뜻:
   1. 묶이다
-- 원형: ikat
-- 상태: draft
 - 출처: 1곳
   - vol3-13 / 응용 대화 1
+- 상태: draft
 
 ### diiklankan | /[diikˈlankan]/
 - 품사: 동사
 - 뜻:
   1. 광고되다
-- 원형: iklankan
-- 상태: draft
 - 출처: 1곳
   - vol3-01 / 기본 대화 1
+- 상태: draft
 
 ### diingat | /[diˈiŋat]/
 - 품사: 동사
 - 뜻:
   1. 기억되다
-- 원형: ingat
-- 상태: draft
 - 출처: 1곳
   - vol8-16 / 기본 대화 1
+- 상태: draft
 
 ### dijalani | /[didʒaˈlani]/
 - 품사: 동사
 - 뜻:
   1. 겪다
   2. 수행되다
-- 원형: jalani
-- 상태: draft
 - 출처: 1곳
   - vol7-06 / 기본 대화 1
+- 상태: draft
 
 ### dijalankan | /[didʒaˈlankan]/
 - 품사: 동사
 - 뜻:
   1. 운영되다
   2. 실행되다
-- 원형: jalankan
-- 상태: draft
 - 출처: 1곳
   - vol8-15 / 기본 대화 1
+- 상태: draft
 
 ### dijanjikan | /[didʒanˈdʒikan]/
 - 품사: 동사
 - 뜻:
   1. 약속되다
-- 원형: janjikan
-- 상태: draft
 - 출처: 1곳
   - vol7-12 / 기본 대화 1
+- 상태: draft
 
 ### dijawab | /[diˈdʒawab]/
 - 품사: 동사
 - 뜻:
   1. 대답되다
-- 원형: jawab
-- 상태: draft
 - 출처: 1곳
   - vol8-09 / 응용 대화 1
+- 상태: draft
 
 ### dijelaskan | /[didʒəˈlaskan]/
 - 품사: 동사
 - 뜻:
   1. 설명되다
-- 원형: jelaskan
-- 상태: draft
 - 출처: 2곳
   - vol5-17 / 기본 대화 1
   - vol8-06 / 응용 대화 1
+- 상태: draft
 
 ### dijemput | /[didʒəmˈput]/
 - 품사: 동사
 - 뜻:
   1. 마중받다
   2. 픽업되다
-- 원형: jemput
-- 상태: draft
 - 출처: 1곳
   - vol2-16 / 응용 대화 1
+- 상태: draft
 
 ### dikalibrasi | /[dikalibˈrasi]/
 - 품사: 동사
 - 뜻:
   1. 교정되다
-- 원형: kalibrasi
-- 상태: draft
 - 출처: 1곳
   - vol6-05 / 기본 대화 1
+- 상태: draft
 
 ### dikecilkan | /[dikəˈtʃilkan]/
 - 품사: 동사
 - 뜻:
   1. 작아지다
   2. 줄이다
-- 원형: kecilkan
-- 상태: draft
 - 출처: 1곳
   - vol3-19 / 기본 대화 1
+- 상태: draft
 
 ### dikeluarkan | /[dikəluˈarkan]/
 - 품사: 동사
 - 뜻:
   1. 꺼내지다
   2. 발급되다
-- 원형: keluarkan
-- 상태: draft
 - 출처: 1곳
   - vol2-02 / 기본 대화 1
+- 상태: draft
 
 ### dikemas | /[diˈkəmas]/
 - 품사: 동사
 - 뜻:
   1. 포장되다
-- 원형: kemas
-- 상태: draft
 - 출처: 1곳
   - vol3-20 / 기본 대화 1
+- 상태: draft
 
 ### dikembalikan | /[dikəmbaˈlikan]/
 - 품사: 동사
 - 뜻:
   1. 반환되다
-- 원형: kembalikan
-- 상태: draft
 - 출처: 3곳
   - vol1-17 / 응용 대화 1
   - vol3-18 / 응용 대화 1
   - vol3-20 / 기본 대화 1
+- 상태: draft
 
 ### dikerjakan | /[dikərˈdʒakan]/
 - 품사: 동사
 - 뜻:
   1. 작업되다
-- 원형: kerjakan
-- 상태: draft
 - 출처: 1곳
   - vol5-07 / 기본 대화 1
+- 상태: draft
 
 ### dikirim | /[diˈkirim]/
 - 품사: 동사
 - 뜻:
   1. 보내지다
-- 원형: kirim
-- 상태: draft
 - 출처: 6곳
   - vol2-08 / 응용 대화 1
   - vol4-04 / 응용 대화 1
@@ -1580,114 +1804,112 @@
   - vol5-05 / 응용 대화 1
   - vol5-17 / 기본 대화 1
   - vol7-09 / 기본 대화 1
+- 상태: draft
 
 ### dikonfirmasi | /[dikonfirˈmasi]/
 - 품사: 동사
 - 뜻:
   1. 확인되다
-- 원형: konfirmasi
-- 상태: draft
 - 출처: 1곳
   - vol4-17 / 기본 대화 1
+- 상태: draft
 
 ### dikurangi | /[dikuˈraŋi]/
 - 품사: 동사
 - 뜻:
   1. 줄어들다
   2. 감소되다
-- 원형: kurangi
-- 상태: draft
 - 출처: 2곳
   - vol4-06 / 응용 대화 1
   - vol7-16 / 응용 대화 1
+- 상태: draft
 
 ### dilakukan | /[dilaˈkukan]/
 - 품사: 동사
 - 뜻:
   1. 행해지다
   2. 수행되다
-- 원형: lakukan
-- 상태: draft
 - 출처: 4곳
   - vol6-11 / 기본 대화 1
   - vol6-11 / 응용 대화 1
   - vol6-18 / 응용 대화 1
   - vol8-02 / 응용 대화 1
+- 상태: draft
 
 ### dilaporkan | /[dilaˈporkan]/
 - 품사: 동사
 - 뜻:
   1. 보고되다
-- 원형: laporkan
-- 상태: draft
 - 출처: 1곳
   - vol4-17 / 응용 대화 1
+- 상태: draft
+
+### dilarang | [diˈlaraŋ]
+- 품사: 동사
+- 뜻:
+  1. 금지되다
+- 출처: 1곳
+  - vol2-02 / 묶음 단어 2
+- 상태: draft
 
 ### dilegalisasi | /[dilegalisasi]/
 - 품사: 동사
 - 뜻:
   1. 합법화되다
   2. 공증되다
-- 원형: legalisasi
-- 상태: draft
 - 출처: 1곳
   - vol3-06 / 응용 대화 1
+- 상태: draft
 
 ### diluncurkan | /[dilunˈtʃurkan]/
 - 품사: 동사
 - 뜻:
   1. 출시되다
   2. 발사되다
-- 원형: luncurkan
-- 상태: draft
 - 출처: 1곳
   - vol4-07 / 응용 대화 1
+- 상태: draft
 
 ### dimajukan | /[dimaˈdʒukan]/
 - 품사: 동사
 - 뜻:
   1. 일정이 앞당겨지다
-- 원형: majukan
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
   - vol4-05 / 응용 대화 1
+  - vol4-05 / 주요 단어
   - vol4-17 / 응용 대화 1
+- 상태: draft
 
 ### dimaksud | /[diˈmaksud]/
 - 품사: 동사
 - 뜻:
   1. 의미된
   2. 언급된
-- 원형: maksud
-- 상태: draft
 - 출처: 1곳
   - vol6-08 / 기본 대화 1
+- 상태: draft
 
 ### diminati | /[dimiˈnati]/
 - 품사: 동사
 - 뜻:
   1. 인기를 얻다
   2. 관심받다
-- 원형: minati
-- 상태: draft
 - 출처: 1곳
   - vol6-13 / 기본 대화 1
+- 상태: draft
 
 ### diminum | /[diˈminum]/
 - 품사: 동사
 - 뜻:
   1. 마셔지다
-- 원형: minum
-- 상태: draft
 - 출처: 1곳
   - vol1-07 / 응용 대화 1
+- 상태: draft
 
 ### dimulai | /[diˈmulai]/
 - 품사: 동사
 - 뜻:
   1. 시작되다
-- 원형: mulai
-- 상태: draft
 - 출처: 6곳
   - vol3-15 / 기본 대화 1
   - vol4-02 / 기본 대화 1
@@ -1695,340 +1917,317 @@
   - vol8-06 / 기본 대화 1
   - vol8-07 / 응용 대화 1
   - vol8-12 / 기본 대화 1
+- 상태: draft
 
 ### dina | /[ˈdina]/
 - 품사: 고유명사
 - 뜻:
   1. 디나(이름)
-- 상태: draft
 - 출처: 1곳
   - vol1-10 / 기본 대화 1
+- 상태: draft
 
 ### dinaikkan | /[dinaˈikan]/
 - 품사: 동사
 - 뜻:
   1. 인상되다
   2. 올려지다
-- 원형: naikkan
-- 상태: draft
 - 출처: 1곳
   - vol8-13 / 기본 대화 1
+- 상태: draft
 
 ### dinas | /[ˈdinas]/
 - 품사: 명사
 - 뜻:
   1. 근무
   2. 관청
-- 상태: draft
 - 출처: 1곳
   - vol4-17 / 기본 대화 1
+- 상태: draft
 
 ### dingin | /[ˈdiŋɪn]/
 - 품사: 형용사
 - 뜻:
   1. 추운
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
   - vol1-01 / 기본 대화 1
   - vol1-11 / 응용 대화 1
+  - vol1-11 / 주요 단어
+- 상태: draft
 
 ### dipakai | /[diˈpakai]/
 - 품사: 동사
 - 뜻:
   1. 사용되다
-- 원형: pakai
-- 상태: draft
 - 출처: 3곳
   - vol2-15 / 기본 대화 1
   - vol3-04 / 기본 대화 1
   - vol4-01 / 응용 대화 1
+- 상태: draft
 
 ### dipasang | /[diˈpasaŋ]/
 - 품사: 동사
 - 뜻:
   1. 설치되다
-- 원형: pasang
-- 상태: draft
 - 출처: 2곳
   - vol3-03 / 기본 대화 1
   - vol3-03 / 응용 대화 1
+- 상태: draft
 
 ### dipegang | /[diˈpəgaŋ]/
 - 품사: 동사
 - 뜻:
   1. 잡히다
-- 원형: pegang
-- 상태: draft
 - 출처: 1곳
   - vol5-03 / 기본 대화 1
+- 상태: draft
 
 ### diperbaiki | /[dipərˈbaiki]/
 - 품사: 동사
 - 뜻:
   1. 수리되다
-- 원형: perbaiki
-- 상태: draft
 - 출처: 3곳
   - vol4-19 / 응용 대화 1
   - vol5-15 / 응용 대화 1
   - vol6-06 / 응용 대화 1
+- 상태: draft
 
 ### diperbarui | /[dipərˈbarui]/
 - 품사: 동사
 - 뜻:
   1. 갱신되다
-- 원형: perbarui
-- 상태: draft
 - 출처: 1곳
   - vol6-09 / 응용 대화 1
+- 상태: draft
 
 ### dipercaya | /[dipərˈtʃaya]/
 - 품사: 동사
 - 뜻:
   1. 믿어지다
   2. 신뢰받다
-- 원형: percaya
-- 상태: draft
 - 출처: 1곳
   - vol8-02 / 응용 대화 1
+- 상태: draft
 
 ### dipercepat | /[dipərˈtʃəpat]/
 - 품사: 동사
 - 뜻:
   1. 가속되다
   2. 앞당겨지다
-- 원형: percepat
-- 상태: draft
 - 출처: 1곳
   - vol7-17 / 응용 대화 1
+- 상태: draft
 
 ### diperiksa | /[dipəˈriksa]/
 - 품사: 동사
 - 뜻:
   1. 진찰받다
-- 어원: periksa
-- 원형: periksa
-- 상태: draft
-- 출처: 4곳
+- 출처: 5곳
   - vol2-05 / 기본 대화 1
+  - vol3-17 / 묶음 단어 2
   - vol3-19 / 응용 대화 1
   - vol4-03 / 응용 대화 1
   - vol7-09 / 기본 대화 1
+- 상태: draft
 
 ### diperjelas | /[dipərdʒəˈlas]/
 - 품사: 동사
 - 뜻:
   1. 명확해지다
-- 원형: perjelas
-- 상태: draft
 - 출처: 1곳
   - vol6-05 / 응용 대화 1
+- 상태: draft
 
 ### diperkirakan | /[dipərkiraˈkan]/
 - 품사: 동사
 - 뜻:
   1. 추정되다
-- 원형: perkirakan
-- 상태: draft
 - 출처: 2곳
   - vol2-18 / 기본 대화 1
   - vol8-07 / 응용 대화 1
+- 상태: draft
 
 ### diperpanjang | /[dipərpanˈdʒaŋ]/
 - 품사: 동사
 - 뜻:
   1. 연장되다
-- 원형: perpanjang
-- 상태: draft
 - 출처: 4곳
   - vol3-01 / 응용 대화 1
   - vol3-04 / 응용 대화 1
   - vol3-20 / 응용 대화 1
   - vol4-11 / 기본 대화 1
+- 상태: draft
 
 ### dipesan | /[diˈpəsan]/
 - 품사: 동사
 - 뜻:
   1. 주문되다
-- 원형: pesan
-- 상태: draft
 - 출처: 1곳
   - vol4-17 / 기본 대화 1
+- 상태: draft
 
 ### dipindahkan | /[dipinˈdahkan]/
 - 품사: 동사
 - 뜻:
   1. 옮겨지다
-- 원형: pindahkan
-- 상태: draft
 - 출처: 2곳
   - vol3-02 / 기본 대화 1
   - vol5-16 / 응용 대화 1
+- 상태: draft
 
 ### dipisah | /[diˈpisah]/
 - 품사: 동사
 - 뜻:
   1. 분리되다
-- 원형: pisah
-- 상태: draft
 - 출처: 1곳
   - vol3-07 / 기본 대화 1
+- 상태: draft
 
 ### diproses | /[diˈproses]/
 - 품사: 동사
 - 뜻:
   1. 처리되다
-- 원형: proses
-- 상태: draft
 - 출처: 1곳
   - vol5-07 / 응용 대화 1
+- 상태: draft
 
 ### diputuskan | /[dipuˈtuskan]/
 - 품사: 동사
 - 뜻:
   1. 결정되다
-- 원형: putuskan
-- 상태: draft
 - 출처: 1곳
   - vol8-15 / 응용 대화 1
+- 상태: draft
 
 ### dirawat | /[diˈrawat]/
 - 품사: 동사
 - 뜻:
   1. 치료받다
   2. 돌봄받다
-- 원형: rawat
-- 상태: draft
 - 출처: 1곳
   - vol7-19 / 응용 대화 1
+- 상태: draft
 
 ### diri | /[ˈdiri]/
 - 품사: 명사
 - 뜻:
   1. 자신
-- 상태: draft
 - 출처: 1곳
   - vol8-17 / 응용 대화 1
+- 상태: draft
 
 ### diringkas | /[diˈriŋkas]/
 - 품사: 동사
 - 뜻:
   1. 요약되다
-- 원형: ringkas
-- 상태: draft
 - 출처: 1곳
   - vol4-09 / 응용 대화 1
+- 상태: draft
 
 ### disablon | /[diˈsablon]/
 - 품사: 동사
 - 뜻:
   1. 스크린 인쇄되다
-- 원형: sablon
-- 상태: draft
 - 출처: 1곳
   - vol4-05 / 기본 대화 1
+- 상태: draft
 
 ### disahkan | /[diˈsahkan]/
 - 품사: 동사
 - 뜻:
   1. 승인되다
-- 어원: sah
-- 원형: sah
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol5-08 / 응용 대화 1
+  - vol5-08 / 주요 단어
+- 상태: draft
 
 ### disebabkan | /[disəbabˈkan]/
 - 품사: 동사
 - 뜻:
   1. ~때문이다
   2. 야기되다
-- 원형: sebabkan
-- 상태: draft
 - 출처: 1곳
   - vol6-12 / 기본 대화 1
+- 상태: draft
 
 ### disederhanakan | /[disədərhaˈnakan]/
 - 품사: 동사
 - 뜻:
   1. 단순화되다
-- 원형: sederhanakan
-- 상태: draft
 - 출처: 1곳
   - vol8-04 / 응용 대화 1
+- 상태: draft
 
 ### diselesaikan | /[disələˈsaikan]/
 - 품사: 동사
 - 뜻:
   1. 완료되다
   2. 해결되다
-- 원형: selesaikan
-- 상태: draft
 - 출처: 1곳
   - vol5-19 / 기본 대화 1
+- 상태: draft
 
 ### disepakati | /[disəpaˈkati]/
 - 품사: 동사
 - 뜻:
   1. 합의되다
-- 원형: sepakati
-- 상태: draft
 - 출처: 5곳
   - vol5-14 / 응용 대화 1
   - vol6-04 / 기본 대화 1
   - vol6-17 / 응용 대화 1
   - vol6-20 / 기본 대화 1
   - vol8-18 / 기본 대화 1
+- 상태: draft
 
 ### disertai | /[diˈsərtai]/
 - 품사: 동사
 - 뜻:
   1. 동반되다
-- 원형: sertai
-- 상태: draft
 - 출처: 1곳
   - vol5-08 / 응용 대화 1
+- 상태: draft
 
 ### disesuaikan | /[disəsuˈaikan]/
 - 품사: 동사
 - 뜻:
   1. 조정되다
   2. 맞춰지다
-- 원형: sesuaikan
-- 상태: draft
 - 출처: 2곳
   - vol4-17 / 응용 대화 1
   - vol6-02 / 응용 대화 1
+- 상태: draft
 
 ### disetujui | /[disəˈtudʒui]/
 - 품사: 동사
 - 뜻:
   1. 승인되다
-- 원형: setujui
-- 상태: draft
 - 출처: 2곳
   - vol5-04 / 응용 대화 1
   - vol7-10 / 기본 대화 1
+- 상태: draft
 
 ### diskon | /[ˈdɪskon]/
 - 품사: 명사
 - 뜻:
   1. 할인
-- 어원: 영어계
-- 상태: draft
-- 출처: 4곳
+- 출처: 9곳
+  - vol1-06 / 묶음 단어 1
+  - vol1-17 / 주요 단어
   - vol2-15 / 응용 대화 1
+  - vol2-15 / 주요 단어
+  - vol6-02 / 묶음 단어 1
+  - vol6-09 / 주요 단어
   - vol6-11 / 기본 대화 1
   - vol6-11 / 응용 대화 1
   - vol6-15 / 응용 대화 1
+- 상태: draft
 
 ### diskusi | /[disˈkusi]/
 - 품사: 명사
 - 뜻:
   1. 논의
-- 상태: draft
-- 출처: 10곳
+- 출처: 11곳
+  - vol3-19 / 묶음 단어 1
   - vol4-19 / 기본 대화 1
   - vol4-20 / 기본 대화 1
   - vol5-11 / 응용 대화 1
@@ -2039,333 +2238,368 @@
   - vol8-13 / 기본 대화 1
   - vol8-15 / 기본 대화 1
   - vol8-18 / 기본 대화 1
+- 상태: draft
 
 ### distribusi | /[distriˈbusi]/
 - 품사: 명사
 - 뜻:
   1. 유통
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
+  - vol6-10 / 묶음 단어 1
   - vol6-13 / 기본 대화 1
   - vol6-13 / 응용 대화 1
+- 상태: draft
 
 ### distributor | /[distriˈbutor]/
 - 품사: 명사
 - 뜻:
   1. 유통업자
-- 상태: draft
 - 출처: 1곳
   - vol6-10 / 기본 대화 1
+- 상태: draft
+
+### distributor tunggal | [distriˈbutor ˈtuŋɡal]
+- 품사: 명사
+- 뜻:
+  1. 단독 유통사
+- 출처: 1곳
+  - vol6-10 / 주요 단어
+- 상태: draft
 
 ### ditambah | /[diˈtambah]/
 - 품사: 동사
 - 뜻:
   1. 추가되다
-- 원형: tambah
-- 상태: draft
 - 출처: 2곳
   - vol1-01 / 응용 대화 1
   - vol4-12 / 기본 대화 1
+- 상태: draft
 
 ### ditandatangani | /[ditandataˈŋani]/
 - 품사: 동사
 - 뜻:
   1. 서명되다
-- 원형: tandatangani
-- 상태: draft
 - 출처: 1곳
   - vol6-13 / 응용 대화 1
+- 상태: draft
 
 ### ditanggung | /diˈtaŋɡuŋ/
 - 품사: 동사
 - 뜻:
   1. 보장되다
-- 어원: tanggung
-- 원형: tanggung
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
+  - vol3-17 / 묶음 단어 2
   - vol3-17 / 응용 대화 1
   - vol6-18 / 기본 대화 1
+- 상태: draft
 
 ### ditanya | /diˈtaɲa/
 - 품사: 동사
 - 뜻:
   1. 질문을 받다
-- 원형: tanya
-- 상태: draft
 - 출처: 1곳
   - vol8-17 / 응용 대화 1
+- 상태: draft
 
 ### ditanyakan | /ditanyaˈkan/
 - 품사: 동사
 - 뜻:
   1. 질문받다
   2. 문의되다
-- 원형: tanya
-- 상태: draft
 - 출처: 1곳
   - vol8-07 / 기본 대화 1
+- 상태: draft
 
 ### ditaruh | /diˈtaruh/
 - 품사: 동사
 - 뜻:
   1. 놓이다
   2. 두어지다
-- 원형: taruh
-- 상태: draft
 - 출처: 1곳
   - vol3-02 / 응용 대화 1
+- 상태: draft
 
 ### ditelusuri | /ditəluˈsuri/
 - 품사: 동사
 - 뜻:
   1. 추적되다
   2. 조사되다
-- 원형: telusur
-- 상태: draft
 - 출처: 1곳
   - vol6-06 / 응용 대화 1
+- 상태: draft
 
 ### diterbitkan | /ditərˈbitkan/
 - 품사: 동사
 - 뜻:
   1. 출판되다
   2. 발행되다
-- 원형: terbit
-- 상태: draft
 - 출처: 1곳
   - vol6-11 / 기본 대화 1
+- 상태: draft
 
 ### diterima | /ditəˈrima/
 - 품사: 동사
 - 뜻:
   1. 합격하다
   2. 받아들여지다
-- 어원: terima
-- 원형: terima
-- 상태: draft
-- 출처: 4곳
+- 출처: 5곳
+  - vol3-16 / 묶음 단어 2
   - vol6-11 / 기본 대화 1
   - vol6-19 / 응용 대화 1
   - vol7-03 / 응용 대화 1
   - vol7-16 / 응용 대화 1
+- 상태: draft
 
 ### ditinjau | /diˈtiɲau/
 - 품사: 동사
 - 뜻:
   1. 검토되다
   2. 고려되다
-- 원형: tinjau
-- 상태: draft
 - 출처: 4곳
   - vol4-09 / 응용 대화 1
   - vol5-12 / 기본 대화 1
   - vol5-13 / 응용 대화 1
   - vol6-15 / 응용 대화 1
+- 상태: draft
 
 ### ditolak | /diˈtolak/
 - 품사: 동사
 - 뜻:
   1. 거부되다
   2. 거절되다
-- 원형: tolak
-- 상태: draft
 - 출처: 1곳
   - vol8-14 / 기본 대화 1
+- 상태: draft
 
 ### ditukar | /diˈtukar/
 - 품사: 동사
 - 뜻:
   1. 교환되다
   2. 바뀌다
-- 원형: tukar
-- 상태: draft
 - 출처: 2곳
   - vol1-08 / 기본 대화 1
   - vol1-17 / 응용 대화 1
+- 상태: draft
 
 ### ditulis | /diˈtulis/
 - 품사: 동사
 - 뜻:
   1. 쓰이다
   2. 작성되다
-- 원형: tulis
-- 상태: draft
 - 출처: 1곳
   - vol7-03 / 응용 대화 1
+- 상태: draft
 
 ### ditunda | /diˈtunda/
 - 품사: 동사
 - 뜻:
   1. 연기되다
   2. 미뤄지다
-- 원형: tunda
-- 상태: draft
 - 출처: 2곳
   - vol7-02 / 기본 대화 1
   - vol7-15 / 기본 대화 1
+- 상태: draft
 
 ### ditutup | /diˈtutup/
 - 품사: 동사
 - 뜻:
   1. 닫히다
-- 어원: tutup
-- 원형: tutup
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol2-08 / 기본 대화 1
+  - vol2-08 / 묶음 단어 2
+- 상태: draft
 
 ### diubah | /diˈubah/
 - 품사: 동사
 - 뜻:
   1. 변경되다
   2. 바뀌다
-- 원형: ubah
-- 상태: draft
 - 출처: 1곳
   - vol2-12 / 응용 대화 1
+- 상태: draft
 
 ### diuji | /diˈudʒi/
 - 품사: 동사
 - 뜻:
   1. 시험되다
   2. 검증되다
-- 원형: uji
-- 상태: draft
 - 출처: 1곳
   - vol6-06 / 응용 대화 1
+- 상태: draft
 
 ### diulang | /diˈulaŋ/
 - 품사: 동사
 - 뜻:
   1. 반복되다
-- 원형: ulang
-- 상태: draft
 - 출처: 1곳
   - vol1-03 / 응용 대화 1
+- 상태: draft
 
 ### diundur | /diˈundur/
 - 품사: 동사
 - 뜻:
   1. 연기되다
   2. 미뤄지다
-- 원형: undur
-- 상태: draft
 - 출처: 1곳
   - vol6-04 / 기본 대화 1
+- 상태: draft
 
 ### divisi | /diˈvisi/
 - 품사: 명사
 - 뜻:
   1. 부서
-- 상태: draft
-- 출처: 3곳
+- 출처: 4곳
   - vol4-20 / 응용 대화 1
   - vol5-01 / 기본 대화 1
+  - vol5-01 / 묶음 단어 1
   - vol8-06 / 기본 대화 1
+- 상태: draft
 
 ### dokter | /ˈdoktər/
 - 품사: 명사
 - 뜻:
   1. 의사
-- 어원: 네덜란드어계
-- 상태: draft
-- 출처: 5곳
+- 출처: 8곳
   - vol1-07 / 응용 대화 1
   - vol1-18 / 기본 대화 1
+  - vol1-18 / 묶음 단어 1
   - vol2-19 / 응용 대화 1
+  - vol2-19 / 주요 단어
   - vol3-17 / 기본 대화 1
   - vol3-17 / 응용 대화 1
+  - vol3-17 / 주요 단어
+- 상태: draft
 
 ### dokumen | /doˈkumen/
 - 품사: 명사
 - 뜻:
   1. 문서
-- 상태: draft
-- 출처: 7곳
+- 출처: 11곳
   - vol3-06 / 응용 대화 1
+  - vol4-09 / 묶음 단어 1
   - vol5-09 / 기본 대화 1
   - vol5-11 / 기본 대화 1
+  - vol5-11 / 주요 단어
   - vol5-12 / 기본 대화 1
   - vol5-12 / 응용 대화 1
+  - vol5-12 / 주요 단어
   - vol5-14 / 응용 대화 1
   - vol8-18 / 응용 대화 1
+  - vol8-18 / 주요 단어
+- 상태: draft
 
 ### dokumennya | /dokuˈmenɲa/
 - 품사: 명사
 - 뜻:
   1. 그 문서
-- 원형: dokumen
-- 상태: draft
 - 출처: 1곳
   - vol5-12 / 기본 대화 1
+- 상태: draft
 
 ### domisili | /domiˈsili/
 - 품사: 명사
 - 뜻:
   1. 거주지
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol3-06 / 기본 대화 1
+  - vol3-06 / 주요 단어
+- 상태: draft
 
 ### dompet | /ˈdompet/
 - 품사: 명사
 - 뜻:
   1. 지갑
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol2-17 / 기본 대화 1
+  - vol2-17 / 주요 단어
+- 상태: draft
 
 ### dompetnya | /ˈdompetɲa/
 - 품사: 명사
 - 뜻:
   1. 그 지갑
-- 원형: dompet
-- 상태: draft
 - 출처: 1곳
   - vol2-17 / 기본 대화 1
+- 상태: draft
+
+### dosis | [ˈdosis]
+- 품사: 명사
+- 뜻:
+  1. 복용량
+- 출처: 2곳
+  - vol1-07 / 주요 단어
+  - vol2-19 / 묶음 단어 2
+- 상태: draft
 
 ### draf | /draf/
 - 품사: 명사
 - 뜻:
   1. 초안
-- 상태: draft
-- 출처: 19곳
+- 출처: 25곳
   - vol4-01 / 응용 대화 1
   - vol4-03 / 기본 대화 1
   - vol4-03 / 응용 대화 1
+  - vol4-03 / 주요 단어
   - vol4-09 / 기본 대화 1
+  - vol4-09 / 주요 단어
   - vol4-11 / 응용 대화 1
   - vol4-17 / 기본 대화 1
   - vol4-20 / 응용 대화 1
   - vol5-02 / 응용 대화 1
   - vol5-08 / 응용 대화 1
+  - vol5-08 / 주요 단어
   - vol5-10 / 응용 대화 1
   - vol5-11 / 응용 대화 1
+  - vol5-15 / 묶음 단어 1
   - vol5-20 / 기본 대화 1
   - vol6-05 / 기본 대화 1
   - vol6-05 / 응용 대화 1
   - vol6-07 / 응용 대화 1
+  - vol6-07 / 주요 단어
   - vol6-09 / 응용 대화 1
   - vol6-20 / 응용 대화 1
   - vol8-07 / 응용 대화 1
   - vol8-18 / 응용 대화 1
+  - vol8-18 / 주요 단어
+- 상태: draft
+
+### draf awal | [draf ˈawal]
+- 품사: 명사구
+- 뜻:
+  1. 초안
+- 출처: 1곳
+  - vol4-09 / 묶음 단어 1
+- 상태: draft
+
+### draf bersama | [ˈdraf bərˈsama]
+- 품사: 구
+- 뜻:
+  1. 공동 초안
+- 출처: 1곳
+  - vol8-18 / 묶음 단어 1
+- 상태: draft
+
+### draf kontrak | [ˈdraf ˈkontrak]
+- 품사: 명사
+- 뜻:
+  1. 계약 초안
+- 출처: 1곳
+  - vol6-19 / 묶음 단어 1
+- 상태: draft
 
 ### drafnya | /ˈdrafɲa/
 - 품사: 명사
 - 뜻:
   1. 그 초안
-- 원형: draf
-- 상태: draft
 - 출처: 1곳
   - vol4-03 / 응용 대화 1
+- 상태: draft
 
 ### dua | /ˈdua/
 - 품사: 수사
 - 뜻:
   1. 둘
   2. 2
-- 상태: draft
 - 출처: 90곳
   - vol1-01 / 기본 대화 1
   - vol1-03 / 응용 대화 1
@@ -2457,13 +2691,13 @@
   - vol8-15 / 기본 대화 1
   - vol8-17 / 기본 대화 1
   - vol8-18 / 응용 대화 1
+- 상태: draft
 
 ### duduk | /ˈduduk/
 - 품사: 동사
 - 뜻:
   1. 앉다
   2. 거주하다
-- 상태: draft
 - 출처: 8곳
   - vol1-18 / 응용 대화 1
   - vol1-19 / 응용 대화 1
@@ -2473,31 +2707,33 @@
   - vol3-16 / 기본 대화 1
   - vol4-13 / 기본 대화 1
   - vol7-03 / 기본 대화 1
+- 상태: draft
 
 ### dukuh | /ˈdukuh/
 - 품사: 명사
 - 뜻:
   1. 작은 마을
   2. 촌락
-- 상태: draft
 - 출처: 1곳
   - vol2-11 / 응용 대화 1
+- 상태: draft
 
 ### dukungan | /duˈkuŋan/
 - 품사: 명사
 - 뜻:
   1. 지원
-- 상태: draft
-- 출처: 2곳
+- 출처: 4곳
+  - vol4-08 / 묶음 단어 1
+  - vol5-03 / 묶음 단어 1
   - vol6-14 / 기본 대화 1
   - vol6-15 / 기본 대화 1
+- 상태: draft
 
 ### dulu | /ˈdulu/
 - 품사: 부사
 - 뜻:
   1. 먼저
   2. 이전에
-- 상태: draft
 - 출처: 35곳
   - vol1-03 / 기본 대화 1
   - vol1-04 / 기본 대화 1
@@ -2534,20 +2770,23 @@
   - vol7-18 / 기본 대화 1
   - vol8-09 / 응용 대화 1
   - vol8-11 / 기본 대화 1
+- 상태: draft
 
 ### durasi | /duˈrasi/
 - 품사: 명사
 - 뜻:
   1. 소요 시간
-- 상태: draft
-- 출처: 1곳
+- 출처: 3곳
+  - vol2-16 / 묶음 단어 1
   - vol5-05 / 응용 대화 1
+  - vol5-05 / 주요 단어
+- 상태: draft
 
 ### durasinya | /duraˈsiɲa/
 - 품사: 명사
 - 뜻:
   1. 그 소요 시간
-- 원형: durasi
-- 상태: draft
 - 출처: 1곳
   - vol4-11 / 기본 대화 1
+- 상태: draft
+

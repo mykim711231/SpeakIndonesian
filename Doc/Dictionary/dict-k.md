@@ -1,16 +1,16 @@
 # 인도네시아어 단어장 · K
 
-단어 수: 230
+단어 수: 351
 
 ### kabar | /kaˈbar/
 - 품사: 명사
 - 뜻:
   1. 소식
   2. 안부
-- 상태: draft
-- 출처: 9곳
+- 출처: 10곳
   - vol3-01 / 응용 대화 1
   - vol3-10 / 응용 대화 1
+  - vol3-10 / 주요 단어
   - vol3-17 / 응용 대화 1
   - vol4-05 / 응용 대화 1
   - vol4-07 / 기본 대화 1
@@ -18,14 +18,13 @@
   - vol7-04 / 응용 대화 1
   - vol7-12 / 응용 대화 1
   - vol7-19 / 기본 대화 1
+- 상태: draft
 
 ### kabari | /kaˈbari/
 - 품사: 동사
 - 뜻:
   1. 소식 전하다
   2. 알리다
-- 원형: kabar
-- 상태: draft
 - 출처: 6곳
   - vol1-04 / 응용 대화 1
   - vol3-08 / 응용 대화 1
@@ -33,116 +32,117 @@
   - vol4-01 / 응용 대화 1
   - vol7-15 / 응용 대화 1
   - vol7-17 / 응용 대화 1
+- 상태: draft
 
 ### kabarnya | /kaˈbarɲa/
 - 품사: 명사
 - 뜻:
   1. 그 소식
   2. 소식
-- 원형: kabar
-- 상태: draft
 - 출처: 1곳
   - vol7-12 / 응용 대화 1
+- 상태: draft
 
 ### kabel | /ˈkabəl/
 - 품사: 명사
 - 뜻:
   1. 케이블
-- 상태: draft
-- 출처: 1곳
+- 출처: 3곳
   - vol3-03 / 응용 대화 1
+  - vol3-03 / 주요 단어
+  - vol3-08 / 묶음 단어 1
+- 상태: draft
 
 ### kabin | /ˈkabin/
 - 품사: 명사
 - 뜻:
   1. 캐빈
   2. 객실
-- 상태: draft
 - 출처: 2곳
   - vol2-01 / 응용 대화 1
   - vol2-02 / 응용 대화 1
+- 상태: draft
 
 ### kaca | /ˈkatʃa/
 - 품사: 명사
 - 뜻:
   1. 유리
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol3-07 / 기본 대화 1
+  - vol3-07 / 묶음 단어 1
+- 상태: draft
 
 ### kadang | /ˈkadaŋ/
 - 품사: 부사
 - 뜻:
   1. 때때로
   2. 가끔
-- 상태: draft
 - 출처: 2곳
   - vol1-10 / 기본 대화 1
   - vol8-17 / 응용 대화 1
+- 상태: draft
 
 ### kafe | /ˈkafe/
 - 품사: 명사
 - 뜻:
   1. 카페
-- 상태: draft
 - 출처: 1곳
   - vol1-20 / 응용 대화 1
+- 상태: draft
 
 ### kahar | /ˈkahar/
 - 품사: 명사
 - 뜻:
   1. 불가항력
-- 상태: draft
 - 출처: 1곳
   - vol6-12 / 기본 대화 1
+- 상태: draft
 
 ### kain | /ˈkain/
 - 품사: 명사
 - 뜻:
   1. 천
   2. 직물
-- 상태: draft
 - 출처: 1곳
   - vol4-05 / 기본 대화 1
+- 상태: draft
 
 ### kainnya | /ˈkainɲa/
 - 품사: 명사
 - 뜻:
   1. 그 천
-- 원형: kain
-- 상태: draft
 - 출처: 1곳
   - vol4-05 / 기본 대화 1
+- 상태: draft
 
 ### kak | /kak/
 - 품사: 명사
 - 뜻:
   1. 손위 형제자매(호칭)
-- 상태: draft
 - 출처: 4곳
   - vol1-01 / 기본 대화 1
   - vol1-01 / 응용 대화 1
   - vol1-02 / 기본 대화 1
   - vol1-02 / 응용 대화 1
+- 상태: draft
 
 ### kaki | /ˈkaki/
 - 품사: 명사
 - 뜻:
   1. 발
   2. 다리
-- 상태: draft
 - 출처: 4곳
   - vol1-03 / 기본 대화 1
   - vol2-11 / 응용 대화 1
   - vol2-14 / 기본 대화 1
   - vol2-14 / 응용 대화 1
+- 상태: draft
 
 ### kalau | /ˈkalau/
 - 품사: 접속사
 - 뜻:
   1. 만약
   2. ~면
-- 상태: draft
 - 출처: 83곳
   - vol1-02 / 응용 대화 1
   - vol1-03 / 기본 대화 1
@@ -227,13 +227,57 @@
   - vol8-12 / 기본 대화 1
   - vol8-14 / 기본 대화 1
   - vol8-20 / 기본 대화 1
+- 상태: draft
+
+### kalau begitu | [ˈkalau bəˈɡitu]
+- 품사: 표현
+- 뜻:
+  1. 그렇다면·그럼
+- 출처: 5곳
+  - vol4-02 / 묶음 단어 2
+  - vol4-04 / 묶음 단어 2
+  - vol7-14 / 묶음 단어 2
+  - vol7-16 / 묶음 단어 2
+  - vol7-17 / 묶음 단어 2
+- 상태: draft
+
+### kalau boleh tahu | [ˈkalau ˈbolɛh ˈtahu]
+- 품사: 구
+- 뜻:
+  1. 실례지만 알 수 있을까요
+- 출처: 1곳
+  - vol7-12 / 묶음 단어 2
+- 상태: draft
+
+### kalau memungkinkan | [ˈkalau məmuŋˈkinkan]
+- 품사: 구
+- 뜻:
+  1. 가능하다면
+- 출처: 1곳
+  - vol7-04 / 묶음 단어 2
+- 상태: draft
+
+### kalau tidak keberatan | [ˈkalau ˈtidak kəbərˈatan]
+- 품사: 표현
+- 뜻:
+  1. 괜찮으시다면
+- 출처: 1곳
+  - vol4-08 / 묶음 단어 2
+- 상태: draft
+
+### kaleng | [ˈkaləŋ]
+- 품사: 명사
+- 뜻:
+  1. 캔
+- 출처: 1곳
+  - vol3-07 / 묶음 단어 1
+- 상태: draft
 
 ### kali | /ˈkali/
 - 품사: 명사
 - 뜻:
   1. 번, 회
   2. 강
-- 상태: draft
 - 출처: 9곳
   - vol1-07 / 기본 대화 1
   - vol2-19 / 기본 대화 1
@@ -244,53 +288,81 @@
   - vol7-19 / 응용 대화 1
   - vol8-17 / 응용 대화 1
   - vol8-20 / 기본 대화 1
+- 상태: draft
 
 ### kalimat | /kaˈlimat/
 - 품사: 명사
 - 뜻:
   1. 문장
-- 상태: draft
 - 출처: 2곳
   - vol8-10 / 응용 대화 1
   - vol8-16 / 응용 대화 1
+- 상태: draft
 
 ### kamar | /ˈkamar/
 - 품사: 명사
 - 뜻:
   1. 방
-- 어원: 네덜란드어계
-- 상태: draft
-- 출처: 15곳
+- 출처: 19곳
   - vol1-05 / 기본 대화 1
   - vol1-05 / 응용 대화 1
+  - vol1-05 / 주요 단어
   - vol1-14 / 응용 대화 1
   - vol1-15 / 기본 대화 1
   - vol1-15 / 응용 대화 1
+  - vol1-15 / 주요 단어
   - vol2-07 / 기본 대화 1
   - vol2-07 / 응용 대화 1
+  - vol2-07 / 주요 단어
   - vol2-08 / 응용 대화 1
   - vol2-09 / 기본 대화 1
   - vol2-20 / 기본 대화 1
   - vol3-01 / 기본 대화 1
+  - vol3-01 / 주요 단어
   - vol3-02 / 응용 대화 1
   - vol3-08 / 기본 대화 1
   - vol3-09 / 기본 대화 1
   - vol3-19 / 응용 대화 1
+- 상태: draft
+
+### kamar deluxe | [ˈkamar dəˈluks]
+- 품사: 명사구
+- 뜻:
+  1. 디럭스 객실
+- 출처: 1곳
+  - vol2-07 / 묶음 단어 1
+- 상태: draft
+
+### kamar mandi | [ˈkamar ˈmandi]
+- 품사: 명사
+- 뜻:
+  1. 욕실
+- 출처: 2곳
+  - vol1-05 / 묶음 단어 1
+  - vol3-01 / 묶음 단어 1
+- 상태: draft
+
+### kamar tidur | [ˈkamar ˈtidur]
+- 품사: 명사구
+- 뜻:
+  1. 침실
+- 출처: 1곳
+  - vol3-01 / 묶음 단어 1
+- 상태: draft
 
 ### kamera | /kaˈmɛra/
 - 품사: 명사
 - 뜻:
   1. 카메라
-- 상태: draft
 - 출처: 2곳
   - vol1-10 / 응용 대화 1
   - vol2-02 / 응용 대화 1
+- 상태: draft
 
 ### kami | /ˈkami/
 - 품사: 대명사
 - 뜻:
   1. 우리(청자를 제외한)
-- 상태: draft
 - 출처: 111곳
   - vol1-05 / 응용 대화 1
   - vol2-05 / 응용 대화 1
@@ -403,12 +475,44 @@
   - vol8-06 / 응용 대화 1
   - vol8-07 / 응용 대화 1
   - vol8-11 / 응용 대화 1
+- 상태: draft
+
+### kami akan menghubungi | [ˈkami ˈakan məŋhuˈbuŋi]
+- 품사: 표현
+- 뜻:
+  1. 연락드리겠습니다
+- 출처: 1곳
+  - vol4-13 / 묶음 단어 2
+- 상태: draft
+
+### kami mengusulkan | [ˈkami məŋusulˈkan]
+- 품사: 표현
+- 뜻:
+  1. 저희는 제안합니다
+- 출처: 1곳
+  - vol4-12 / 묶음 단어 2
+- 상태: draft
+
+### kami setuju | [ˈkami səˈtudʒu]
+- 품사: 표현
+- 뜻:
+  1. 저희는 동의합니다
+- 출처: 1곳
+  - vol4-11 / 묶음 단어 2
+- 상태: draft
+
+### kami terbuka untuk | [ˈkami tərˈbuka ˈuntuk]
+- 품사: 표현
+- 뜻:
+  1. 하는 데 열려 있습니다
+- 출처: 1곳
+  - vol4-11 / 묶음 단어 2
+- 상태: draft
 
 ### kamis | /ˈkamis/
 - 품사: 명사
 - 뜻:
   1. 목요일
-- 상태: draft
 - 출처: 12곳
   - vol3-06 / 응용 대화 1
   - vol3-12 / 기본 대화 1
@@ -422,31 +526,32 @@
   - vol5-03 / 응용 대화 1
   - vol5-05 / 응용 대화 1
   - vol5-06 / 응용 대화 1
+- 상태: draft
 
 ### kampanye | /kamˈpaɲə/
 - 품사: 명사
 - 뜻:
   1. 캠페인
-- 상태: draft
-- 출처: 3곳
+- 출처: 4곳
   - vol5-13 / 기본 대화 1
   - vol6-16 / 기본 대화 1
   - vol6-16 / 응용 대화 1
+  - vol6-16 / 주요 단어
+- 상태: draft
 
 ### kampung | /ˈkampʊŋ/
 - 품사: 명사
 - 뜻:
   1. 마을
   2. 촌락
-- 상태: draft
 - 출처: 1곳
   - vol3-10 / 기본 대화 1
+- 상태: draft
 
 ### kamu | /ˈkamu/
 - 품사: 대명사
 - 뜻:
   1. 너
-- 상태: draft
 - 출처: 6곳
   - vol1-10 / 응용 대화 1
   - vol1-12 / 응용 대화 1
@@ -454,61 +559,82 @@
   - vol1-19 / 응용 대화 1
   - vol1-20 / 응용 대화 1
   - vol7-14 / 응용 대화 1
+- 상태: draft
 
 ### kanal | /ˈkanal/
 - 품사: 명사
 - 뜻:
   1. 채널
   2. 경로
-- 상태: draft
-- 출처: 3곳
+- 출처: 4곳
   - vol4-16 / 응용 대화 1
   - vol5-11 / 기본 대화 1
   - vol5-11 / 응용 대화 1
+  - vol5-11 / 주요 단어
+- 상태: draft
 
 ### kanan | /ˈkanan/
 - 품사: 명사
 - 뜻:
   1. 오른쪽
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 5곳
+- 출처: 7곳
   - vol1-03 / 기본 대화 1
+  - vol1-03 / 주요 단어
   - vol2-06 / 응용 대화 1
   - vol2-14 / 기본 대화 1
+  - vol2-14 / 주요 단어
   - vol3-15 / 기본 대화 1
   - vol8-03 / 응용 대화 1
+- 상태: draft
+
+### kandidat | [kandiˈdat]
+- 품사: 명사
+- 뜻:
+  1. 후보자
+- 출처: 2곳
+  - vol4-13 / 묶음 단어 1
+  - vol4-13 / 주요 단어
+- 상태: draft
 
 ### kantong | /ˈkantoŋ/
 - 품사: 명사
 - 뜻:
   1. 봉투
   2. 가방
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol3-11 / 응용 대화 1
+  - vol3-11 / 주요 단어
+- 상태: draft
 
 ### kantor | /ˈkantor/
 - 품사: 명사
 - 뜻:
   1. 사무실
   2. 관청
-- 상태: draft
 - 출처: 5곳
   - vol3-06 / 응용 대화 1
   - vol4-14 / 기본 대화 1
   - vol4-16 / 기본 대화 1
   - vol5-04 / 기본 대화 1
   - vol8-14 / 기본 대화 1
+- 상태: draft
+
+### kantor polisi | [ˈkantor poˈlisi]
+- 품사: 명사구
+- 뜻:
+  1. 경찰서
+- 출처: 1곳
+  - vol2-17 / 묶음 단어 1
+- 상태: draft
 
 ### kapan | /ˈkapan/
 - 품사: 의문사
 - 뜻:
   1. 언제
-- 상태: draft
-- 출처: 21곳
+- 출처: 22곳
   - vol1-02 / 기본 대화 1
   - vol1-20 / 기본 대화 1
+  - vol1-20 / 주요 단어
   - vol2-07 / 응용 대화 1
   - vol2-17 / 기본 대화 1
   - vol2-18 / 기본 대화 1
@@ -528,50 +654,87 @@
   - vol5-12 / 응용 대화 1
   - vol7-08 / 기본 대화 1
   - vol7-12 / 응용 대화 1
+- 상태: draft
+
+### kapan … harus siap | [ˈkapan ˈharus ˈsiap]
+- 품사: 표현
+- 뜻:
+  1. 언제까지 준비돼야 하나요?
+- 출처: 1곳
+  - vol4-05 / 묶음 단어 2
+- 상태: draft
+
+### kapan bisa mulai | [ˈkapan ˈbisa muˈlai]
+- 품사: 표현
+- 뜻:
+  1. 언제 시작할 수 있습니까
+- 출처: 1곳
+  - vol4-13 / 묶음 단어 2
+- 상태: draft
+
+### kapan bisa selesai | [ˈkapan ˈbisa sələˈsai]
+- 품사: 표현
+- 뜻:
+  1. 언제 끝낼 수 있나요?
+- 출처: 1곳
+  - vol4-03 / 묶음 단어 2
+- 상태: draft
 
 ### kapasitas | /kapaˈsitas/
 - 품사: 명사
 - 뜻:
   1. 역량
   2. 수용력
-- 상태: draft
-- 출처: 2곳
+- 출처: 5곳
   - vol4-20 / 응용 대화 1
+  - vol4-20 / 주요 단어
   - vol5-06 / 기본 대화 1
+  - vol5-06 / 주요 단어
+  - vol5-16 / 묶음 단어 1
+- 상태: draft
 
 ### kapasitasnya | /kapaˈsitasɲa/
 - 품사: 명사
 - 뜻:
   1. 역량
   2. 수용력
-- 원형: kapasitas
-- 상태: draft
 - 출처: 1곳
   - vol8-14 / 기본 대화 1
+- 상태: draft
+
+### kapsul | [ˈkapsʊl]
+- 품사: 명사
+- 뜻:
+  1. 캡슐
+- 출처: 1곳
+  - vol1-07 / 묶음 단어 2
+- 상태: draft
 
 ### karantina | /karanˈtina/
 - 품사: 명사
 - 뜻:
   1. 격리
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol6-06 / 기본 대화 1
+  - vol6-06 / 주요 단어
+- 상태: draft
 
 ### kardus | /ˈkardus/
 - 품사: 명사
 - 뜻:
   1. 종이 상자
-- 상태: draft
-- 출처: 2곳
+- 출처: 4곳
   - vol3-02 / 기본 대화 1
+  - vol3-02 / 묶음 단어 1
   - vol3-02 / 응용 대화 1
+  - vol3-20 / 묶음 단어 1
+- 상태: draft
 
 ### karena | /kəˈrena/
 - 품사: 접속사
 - 뜻:
   1. 왜냐하면
   2. 때문에
-- 상태: draft
 - 출처: 20곳
   - vol1-11 / 응용 대화 1
   - vol3-01 / 응용 대화 1
@@ -593,62 +756,131 @@
   - vol8-11 / 기본 대화 1
   - vol8-14 / 기본 대화 1
   - vol8-19 / 응용 대화 1
+- 상태: draft
 
 ### kartu | /ˈkartu/
 - 품사: 명사
 - 뜻:
   1. 카드
-- 어원: 네덜란드어계
-- 상태: draft
-- 출처: 22곳
+- 출처: 28곳
   - vol1-01 / 응용 대화 1
   - vol1-04 / 기본 대화 1
   - vol1-04 / 응용 대화 1
   - vol1-06 / 응용 대화 1
+  - vol1-08 / 묶음 단어 1
   - vol1-17 / 응용 대화 1
   - vol1-18 / 응용 대화 1
   - vol2-04 / 기본 대화 1
   - vol2-06 / 응용 대화 1
   - vol2-09 / 기본 대화 1
   - vol2-11 / 기본 대화 1
+  - vol2-11 / 묶음 단어 1
   - vol2-12 / 기본 대화 1
   - vol2-15 / 응용 대화 1
   - vol2-16 / 응용 대화 1
   - vol2-17 / 기본 대화 1
   - vol3-03 / 응용 대화 1
   - vol3-04 / 기본 대화 1
+  - vol3-04 / 주요 단어
   - vol3-05 / 응용 대화 1
+  - vol3-05 / 주요 단어
   - vol3-11 / 기본 대화 1
+  - vol3-11 / 묶음 단어 2
   - vol3-11 / 응용 대화 1
   - vol3-14 / 기본 대화 1
+  - vol3-14 / 주요 단어
   - vol3-16 / 기본 대화 1
   - vol3-17 / 기본 대화 1
+- 상태: draft
+
+### kartu bagasi | [ˈkartu baˈɡasi]
+- 품사: 명사구
+- 뜻:
+  1. 수하물 인수증
+- 출처: 1곳
+  - vol2-05 / 묶음 단어 1
+- 상태: draft
+
+### kartu berobat | [ˈkartu bəˈrobat]
+- 품사: 명사구
+- 뜻:
+  1. 진료 카드
+- 출처: 1곳
+  - vol3-17 / 묶음 단어 1
+- 상태: draft
+
+### kartu debit | [ˈkartu ˈdɛbit]
+- 품사: 명사구
+- 뜻:
+  1. 직불카드
+- 출처: 1곳
+  - vol3-14 / 묶음 단어 2
+- 상태: draft
+
+### kartu kedatangan | [ˈkartu kəˈdatangan]
+- 품사: 명사구
+- 뜻:
+  1. 입국 신고서
+- 출처: 1곳
+  - vol2-04 / 묶음 단어 1
+- 상태: draft
+
+### kartu keluarga | [ˈkartu kəluˈarɡa]
+- 품사: 명사구
+- 뜻:
+  1. 가족 관계 증명서
+- 출처: 1곳
+  - vol3-06 / 묶음 단어 1
+- 상태: draft
+
+### kartu kredit | [ˈkartu ˈkrɛdit]
+- 품사: 명사구
+- 뜻:
+  1. 신용카드
+- 출처: 2곳
+  - vol2-09 / 주요 단어
+  - vol2-15 / 묶음 단어 2
+- 상태: draft
+
+### kartu naik | [ˈkartu ˈnaik]
+- 품사: 명사구
+- 뜻:
+  1. 탑승권
+- 출처: 1곳
+  - vol2-01 / 묶음 단어 1
+- 상태: draft
 
 ### kartunya | /ˈkartuɲa/
 - 품사: 명사
 - 뜻:
   1. 카드
-- 원형: kartu
-- 상태: draft
 - 출처: 1곳
   - vol3-05 / 응용 대화 1
+- 상태: draft
+
+### karyawan baru | [karˈjawan ˈbaru]
+- 품사: 명사구
+- 뜻:
+  1. 신입 사원
+- 출처: 1곳
+  - vol4-14 / 주요 단어
+- 상태: draft
 
 ### kasar | /ˈkasar/
 - 품사: 형용사
 - 뜻:
   1. 거친
   2. 무례한
-- 상태: draft
 - 출처: 2곳
   - vol7-02 / 응용 대화 1
   - vol7-18 / 기본 대화 1
+- 상태: draft
 
 ### kasih | /ˈkasih/
 - 품사: 명사
 - 뜻:
   1. 사랑
   2. 애정
-- 상태: draft
 - 출처: 99곳
   - vol1-01 / 응용 대화 1
   - vol1-04 / 응용 대화 1
@@ -749,93 +981,99 @@
   - vol8-17 / 응용 대화 1
   - vol8-18 / 응용 대화 1
   - vol8-19 / 기본 대화 1
+- 상태: draft
 
 ### kasir | /kaˈsir/
 - 품사: 명사
 - 뜻:
   1. 계산원
   2. 계산대
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol3-11 / 기본 대화 1
+  - vol3-11 / 주요 단어
+- 상태: draft
 
 ### kasur | /ˈkasʊr/
 - 품사: 명사
 - 뜻:
   1. 침대
   2. 매트리스
-- 상태: draft
 - 출처: 1곳
   - vol3-07 / 응용 대화 1
+- 상태: draft
 
 ### kasus | /ˈkasʊs/
 - 품사: 명사
 - 뜻:
   1. 사례
   2. 사건
-- 상태: draft
 - 출처: 2곳
   - vol6-14 / 응용 대화 1
   - vol8-10 / 기본 대화 1
+- 상태: draft
 
 ### kata | /ˈkata/
 - 품사: 명사
 - 뜻:
   1. 단어
   2. 말
-- 상태: draft
 - 출처: 3곳
   - vol3-03 / 응용 대화 1
   - vol7-05 / 응용 대화 1
   - vol7-18 / 응용 대화 1
+- 상태: draft
+
+### kata sandi | [ˈkata ˈsandi]
+- 품사: 명사구
+- 뜻:
+  1. 비밀번호
+- 출처: 1곳
+  - vol3-03 / 주요 단어
+- 상태: draft
 
 ### katalog | /kataˈlɔɡ/
 - 품사: 명사
 - 뜻:
   1. 카탈로그
-- 상태: draft
 - 출처: 2곳
   - vol4-03 / 기본 대화 1
   - vol4-03 / 응용 대화 1
+- 상태: draft
 
 ### katalognya | /kataˈlɔɡɲa/
 - 품사: 명사
 - 뜻:
   1. 카탈로그
-- 원형: katalog
-- 상태: draft
 - 출처: 1곳
   - vol4-03 / 응용 대화 1
+- 상태: draft
 
 ### katanya | /kaˈtaɲa/
 - 품사: 부사
 - 뜻:
   1. 듣자 하니
   2. 말에 따르면
-- 원형: kata
-- 상태: draft
 - 출처: 4곳
   - vol1-11 / 기본 대화 1
   - vol1-11 / 응용 대화 1
   - vol1-13 / 기본 대화 1
   - vol3-06 / 응용 대화 1
+- 상태: draft
 
 ### kayaknya | /kaˈjaʔɲa/
 - 품사: 부사
 - 뜻:
   1. 아마
   2. ~인 듯하다
-- 원형: kayak
-- 상태: draft
 - 출처: 1곳
   - vol1-20 / 응용 대화 1
+- 상태: draft
 
 ### ke | /kə/
 - 품사: 전치사
 - 뜻:
   1. ~에
   2. ~로
-- 상태: draft
 - 출처: 70곳
   - vol1-03 / 기본 대화 1
   - vol1-03 / 응용 대화 1
@@ -907,133 +1145,185 @@
   - vol7-20 / 기본 대화 1
   - vol8-08 / 응용 대화 1
   - vol8-17 / 기본 대화 1
+- 상태: draft
 
 ### keadaan | /kəˈadaan/
 - 품사: 명사
 - 뜻:
   1. 상태
   2. 형편
-- 어원: ada
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
+  - vol3-10 / 묶음 단어 2
   - vol6-12 / 기본 대화 1
   - vol7-18 / 응용 대화 1
+- 상태: draft
+
+### keadaan kahar | [kəˈadaan ˈkahar]
+- 품사: 명사
+- 뜻:
+  1. 불가항력
+- 출처: 1곳
+  - vol6-12 / 주요 단어
+- 상태: draft
 
 ### keahlian | /kəahˈlian/
 - 품사: 명사
 - 뜻:
   1. 역량
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol4-13 / 기본 대화 1
+  - vol4-13 / 주요 단어
+- 상태: draft
 
 ### keamanan | /kəaˈmanan/
 - 품사: 명사
 - 뜻:
   1. 보안
   2. 안전
-- 어원: aman
-- 상태: draft
-- 출처: 2곳
+- 출처: 4곳
+  - vol2-02 / 주요 단어
+  - vol2-20 / 묶음 단어 1
   - vol4-07 / 기본 대화 1
   - vol8-07 / 응용 대화 1
+- 상태: draft
+
+### keanggotaan | [kəaŋɡoˈtaan]
+- 품사: 명사
+- 뜻:
+  1. 회원 자격
+- 출처: 1곳
+  - vol3-14 / 묶음 단어 2
+- 상태: draft
 
 ### keberangkatan | /kəbəraŋˈkatan/
 - 품사: 명사
 - 뜻:
   1. 출발
-- 어원: berangkat
-- 상태: draft
-- 출처: 4곳
+- 출처: 8곳
+  - vol2-16 / 묶음 단어 1
   - vol2-18 / 기본 대화 1
+  - vol2-18 / 주요 단어
   - vol2-20 / 기본 대화 1
+  - vol2-20 / 주요 단어
   - vol4-17 / 기본 대화 1
   - vol4-17 / 응용 대화 1
+  - vol4-17 / 주요 단어
+- 상태: draft
 
 ### keberatan | /kəbərˈatan/
 - 품사: 명사
 - 뜻:
   1. 이의·문제
-- 상태: draft
-- 출처: 4곳
+- 출처: 13곳
   - vol4-08 / 기본 대화 1
+  - vol4-08 / 주요 단어
+  - vol6-03 / 주요 단어
   - vol6-12 / 기본 대화 1
+  - vol6-12 / 주요 단어
+  - vol7-01 / 묶음 단어 1
+  - vol7-04 / 묶음 단어 1
   - vol7-09 / 기본 대화 1
   - vol7-14 / 기본 대화 1
+  - vol7-14 / 묶음 단어 1
+  - vol7-14 / 주요 단어
+  - vol8-05 / 묶음 단어 1
+  - vol8-11 / 묶음 단어 1
+- 상태: draft
 
 ### keberhasilan | /kəbərhaˈsilan/
 - 품사: 명사
 - 뜻:
   1. 성공
-- 어원: hasil
-- 상태: draft
-- 출처: 3곳
+- 출처: 4곳
   - vol4-19 / 기본 대화 1
   - vol5-10 / 기본 대화 1
+  - vol5-18 / 묶음 단어 1
   - vol6-16 / 응용 대화 1
+- 상태: draft
 
 ### kebijakan | /kəbiˈdʒakan/
 - 품사: 명사
 - 뜻:
   1. 정책
   2. 방침
-- 상태: draft
 - 출처: 2곳
   - vol8-05 / 응용 대화 1
   - vol8-11 / 응용 대화 1
+- 상태: draft
+
+### kebisingan | [kəbiˈsiŋan]
+- 품사: 명사
+- 뜻:
+  1. 소음
+- 출처: 1곳
+  - vol3-19 / 묶음 단어 1
+- 상태: draft
 
 ### kebocoran | /kəboˈtʃoran/
 - 품사: 명사
 - 뜻:
   1. 누출
   2. 유출
-- 상태: draft
 - 출처: 1곳
   - vol3-08 / 기본 대화 1
+- 상태: draft
 
 ### kebugaran | /kəbuˈɡaran/
 - 품사: 명사
 - 뜻:
   1. 건강
   2. 체력
-- 상태: draft
 - 출처: 2곳
   - vol2-08 / 기본 대화 1
   - vol3-14 / 기본 대화 1
+- 상태: draft
 
 ### kebutuhan | /kəbuˈtuhan/
 - 품사: 명사
 - 뜻:
   1. 필요한 것·요구
-- 상태: draft
-- 출처: 3곳
+- 출처: 5곳
+  - vol4-05 / 묶음 단어 1
+  - vol5-13 / 묶음 단어 1
   - vol6-01 / 응용 대화 1
   - vol6-02 / 응용 대화 1
   - vol7-16 / 응용 대화 1
+- 상태: draft
+
+### kecamatan | [kətʃaˈmatan]
+- 품사: 명사
+- 뜻:
+  1. 구청
+- 출처: 1곳
+  - vol3-06 / 묶음 단어 1
+- 상태: draft
 
 ### kecepatan | /kətʃəˈpatan/
 - 품사: 명사
 - 뜻:
   1. 속도
-- 상태: draft
 - 출처: 1곳
   - vol3-14 / 응용 대화 1
+- 상태: draft
 
 ### kecewa | /kəˈtʃɛwa/
 - 품사: 형용사
 - 뜻:
   1. 실망한
-- 어원: kecewa
-- 상태: draft
-- 출처: 2곳
+- 출처: 7곳
+  - vol7-06 / 묶음 단어 1
+  - vol7-06 / 주요 단어
   - vol7-08 / 기본 대화 1
+  - vol7-10 / 묶음 단어 2
+  - vol7-13 / 묶음 단어 1
   - vol7-13 / 응용 대화 1
+  - vol7-13 / 주요 단어
+- 상태: draft
 
 ### kecil | /kəˈtʃil/
 - 품사: 형용사
 - 뜻:
   1. 작은
-- 상태: draft
 - 출처: 13곳
   - vol1-08 / 응용 대화 1
   - vol1-17 / 기본 대화 1
@@ -1048,30 +1338,31 @@
   - vol7-19 / 기본 대화 1
   - vol7-20 / 기본 대화 1
   - vol8-17 / 응용 대화 1
+- 상태: draft
 
 ### kedaluwarsa | /kədaluˈwarsa/
 - 품사: 형용사
 - 뜻:
   1. 유통기한이 지난
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol3-11 / 응용 대화 1
+  - vol3-11 / 주요 단어
+- 상태: draft
 
 ### kedatangan | /kədaˈtaŋan/
 - 품사: 명사
 - 뜻:
   1. 도착
   2. 방문
-- 상태: draft
 - 출처: 1곳
   - vol2-04 / 기본 대화 1
+- 상태: draft
 
 ### kedua | /kəˈdua/
 - 품사: 수사
 - 뜻:
   1. 둘째
   2. 두 번째
-- 상태: draft
 - 출처: 20곳
   - vol1-03 / 기본 대화 1
   - vol4-05 / 기본 대화 1
@@ -1093,200 +1384,284 @@
   - vol8-13 / 응용 대화 1
   - vol8-15 / 기본 대화 1
   - vol8-18 / 기본 대화 1
+- 상태: draft
+
+### kedua pihak | [kəˈdua ˈpihak]
+- 품사: 구
+- 뜻:
+  1. 양측
+- 출처: 1곳
+  - vol8-13 / 묶음 단어 1
+- 상태: draft
 
 ### keduanya | /kəˈduaɲa/
 - 품사: 수사
 - 뜻:
   1. 둘 다
   2. 둘 모두
-- 원형: kedua
-- 상태: draft
 - 출처: 2곳
   - vol2-07 / 응용 대화 1
   - vol5-05 / 기본 대화 1
+- 상태: draft
 
 ### kedutaan | /kəduˈtaan/
 - 품사: 명사
 - 뜻:
   1. 대사관
-- 어원: duta
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol2-17 / 응용 대화 1
+  - vol2-17 / 주요 단어
+- 상태: draft
 
 ### keempatnya | /kəˈəmpatɲa/
 - 품사: 수사
 - 뜻:
   1. 네 번째 것
   2. 네 명 모두
-- 원형: keempat
-- 상태: draft
 - 출처: 1곳
   - vol6-01 / 응용 대화 1
+- 상태: draft
 
 ### kegiatan | /kəɡiˈatan/
 - 품사: 명사
 - 뜻:
   1. 활동
-- 상태: draft
 - 출처: 1곳
   - vol4-12 / 응용 대화 1
+- 상태: draft
 
 ### kehadiran | /kəhaˈdiran/
 - 품사: 명사
 - 뜻:
   1. 출석
   2. 참석
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
+  - vol4-16 / 주요 단어
   - vol8-01 / 기본 대화 1
+- 상태: draft
+
+### kehadiran audiens | [kəhaˈdiran ˈaudjəns]
+- 품사: 구
+- 뜻:
+  1. 청중 참석
+- 출처: 1곳
+  - vol8-09 / 묶음 단어 1
+- 상태: draft
+
+### kehadiran kantor | [kəhaˈdiran ˈkantor]
+- 품사: 명사구
+- 뜻:
+  1. 사무실 출석
+- 출처: 1곳
+  - vol4-16 / 묶음 단어 1
+- 상태: draft
 
 ### kehilangan | /kəhiˈlaŋan/
 - 품사: 동사
 - 뜻:
   1. 잃어버리다
-- 어원: hilang
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol2-17 / 기본 대화 1
+  - vol2-17 / 주요 단어
+- 상태: draft
 
 ### kejadian | /kədʒaˈdian/
 - 품사: 명사
 - 뜻:
   1. 사건
   2. 발생
-- 어원: jadi
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
+  - vol2-17 / 묶음 단어 1
   - vol4-15 / 응용 대화 1
   - vol6-06 / 응용 대화 1
+- 상태: draft
 
 ### kejadiannya | /kədʒaˈdianɲa/
 - 품사: 명사
 - 뜻:
   1. 사건
   2. 발생
-- 원형: kejadian
-- 상태: draft
 - 출처: 1곳
   - vol4-15 / 기본 대화 1
+- 상태: draft
 
 ### kejelasan | /kədʒəˈlasan/
 - 품사: 명사
 - 뜻:
   1. 명확성
   2. 분명함
-- 상태: draft
 - 출처: 2곳
   - vol6-15 / 응용 대화 1
   - vol6-17 / 응용 대화 1
+- 상태: draft
 
 ### kejujuran | /kəˈdʒudʒuran/
 - 품사: 명사
 - 뜻:
   1. 솔직함
-- 어원: jujur
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
   - vol7-05 / 기본 대화 1
+  - vol7-05 / 묶음 단어 2
   - vol7-10 / 응용 대화 1
+- 상태: draft
 
 ### kekhawatiran | /kəkhawaˈtiran/
 - 품사: 명사
 - 뜻:
   1. 우려
   2. 걱정
-- 어원: khawatir
-- 상태: draft
-- 출처: 2곳
+- 출처: 4곳
   - vol6-03 / 기본 대화 1
+  - vol6-03 / 주요 단어
   - vol8-05 / 기본 대화 1
+  - vol8-05 / 주요 단어
+- 상태: draft
+
+### kekuatan utama | [kəkuaˈtan uˈtama]
+- 품사: 구
+- 뜻:
+  1. 주요 강점
+- 출처: 1곳
+  - vol8-19 / 묶음 단어 1
+- 상태: draft
+
+### kekurangan | [kəkuˈraŋan]
+- 품사: 명사
+- 뜻:
+  1. 약점·부족함
+- 출처: 2곳
+  - vol4-10 / 묶음 단어 1
+  - vol8-14 / 주요 단어
+- 상태: draft
 
 ### kekurangannya | /kəkuˈraŋanɲa/
 - 품사: 명사
 - 뜻:
   1. 단점
   2. 결점
-- 원형: kekurangan
-- 상태: draft
 - 출처: 1곳
   - vol7-03 / 기본 대화 1
+- 상태: draft
+
+### kelanjutan | [kəlanˈdʒutan]
+- 품사: 명사
+- 뜻:
+  1. 계속, 후속 진행
+- 출처: 1곳
+  - vol5-07 / 묶음 단어 1
+- 상태: draft
 
 ### kelas | /kəˈlas/
 - 품사: 명사
 - 뜻:
   1. 등급
   2. 클래스
-- 상태: draft
-- 출처: 4곳
+- 출처: 6곳
   - vol2-12 / 기본 대화 1
+  - vol2-12 / 묶음 단어 2
   - vol3-14 / 기본 대화 1
   - vol3-16 / 기본 대화 1
   - vol3-16 / 응용 대화 1
+  - vol3-16 / 주요 단어
+- 상태: draft
+
+### kelas senam | [kəˈlas səˈnam]
+- 품사: 명사구
+- 뜻:
+  1. 체조 수업
+- 출처: 1곳
+  - vol3-14 / 묶음 단어 1
+- 상태: draft
+
+### kelayakan | [kəlaˈyaan]
+- 품사: 명사
+- 뜻:
+  1. 적합성, 적격 여부
+- 출처: 1곳
+  - vol6-05 / 묶음 단어 1
+- 상태: draft
 
 ### kelebihan | /kələˈbihan/
 - 품사: 명사
 - 뜻:
   1. 강점
-- 상태: draft
-- 출처: 1곳
+- 출처: 4곳
+  - vol4-10 / 묶음 단어 1
+  - vol6-14 / 묶음 단어 1
   - vol8-14 / 응용 대화 1
+  - vol8-14 / 주요 단어
+- 상태: draft
+
+### kelebihan dan kekurangan | [kələˈbihan ˈdan kəkuˈraŋan]
+- 품사: 구
+- 뜻:
+  1. 장단점
+- 출처: 1곳
+  - vol8-14 / 묶음 단어 2
+- 상태: draft
+
+### kelebihan waktu | [kələˈbihan ˈwaktu]
+- 품사: 구
+- 뜻:
+  1. 시간 초과
+- 출처: 1곳
+  - vol8-08 / 묶음 단어 1
+- 상태: draft
 
 ### kelebihannya | /kələˈbihanɲa/
 - 품사: 명사
 - 뜻:
   1. 강점
   2. 장점
-- 원형: kelebihan
-- 상태: draft
 - 출처: 1곳
   - vol6-18 / 응용 대화 1
+- 상태: draft
 
 ### kelegaan | /kələˈɡaan/
 - 품사: 명사
 - 뜻:
   1. 안도
   2. 편안함
-- 상태: draft
 - 출처: 1곳
   - vol7-06 / 기본 대화 1
+- 상태: draft
 
 ### keliru | /kəˈliru/
 - 품사: 형용사
 - 뜻:
   1. 잘못된
-- 어원: liru
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
+  - vol7-02 / 묶음 단어 1
   - vol8-07 / 응용 대화 1
+- 상태: draft
 
 ### kelompokkan | /kəˈlompokkan/
 - 품사: 동사
 - 뜻:
   1. 묶다
   2. 분류하다
-- 원형: kelompok
-- 상태: draft
 - 출처: 1곳
   - vol5-08 / 기본 대화 1
+- 상태: draft
 
 ### kelonggaran | /kəloŋˈɡaran/
 - 품사: 명사
 - 뜻:
   1. 융통성
   2. 여유
-- 어원: longgar
-- 상태: draft
-- 출처: 1곳
+- 출처: 4곳
+  - vol6-01 / 묶음 단어 1
   - vol7-04 / 기본 대화 1
+  - vol7-04 / 묶음 단어 1
+  - vol7-04 / 주요 단어
+- 상태: draft
 
 ### keluar | /kəˈluar/
 - 품사: 동사
 - 뜻:
   1. 나가다
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 7곳
+- 출처: 8곳
+  - vol1-04 / 묶음 단어 2
   - vol2-05 / 기본 대화 1
   - vol2-05 / 응용 대화 1
   - vol2-06 / 응용 대화 1
@@ -1294,62 +1669,84 @@
   - vol5-07 / 응용 대화 1
   - vol7-15 / 응용 대화 1
   - vol7-16 / 기본 대화 1
+- 상태: draft
 
 ### keluarga | /kəluˈarɡa/
 - 품사: 명사
 - 뜻:
   1. 가족
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 3곳
+- 출처: 5곳
+  - vol1-09 / 묶음 단어 1
+  - vol3-10 / 묶음 단어 2
   - vol3-16 / 기본 대화 1
   - vol4-16 / 응용 대화 1
   - vol7-04 / 기본 대화 1
+- 상태: draft
 
 ### keluhan | /kəˈluhan/
 - 품사: 명사
 - 뜻:
   1. 증상·불편 사항
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 3곳
+- 출처: 9곳
   - vol1-07 / 기본 대화 1
   - vol1-18 / 기본 대화 1
+  - vol1-18 / 주요 단어
   - vol2-19 / 기본 대화 1
+  - vol3-19 / 묶음 단어 1
+  - vol6-03 / 묶음 단어 1
+  - vol6-06 / 주요 단어
+  - vol7-06 / 묶음 단어 1
+  - vol7-06 / 주요 단어
+- 상태: draft
+
+### kelurahan | [kəluˈrahan]
+- 품사: 명사
+- 뜻:
+  1. 동사무소
+- 출처: 1곳
+  - vol3-06 / 주요 단어
+- 상태: draft
+
+### kemacetan | [kəmaˈtʃətan]
+- 품사: 명사
+- 뜻:
+  1. 교통체증
+- 출처: 1곳
+  - vol2-10 / 묶음 단어 1
+- 상태: draft
 
 ### kemajuan | /kəˈmadʒuan/
 - 품사: 명사
 - 뜻:
   1. 진행
   2. 진척
-- 어원: maju
-- 상태: draft
-- 출처: 1곳
+- 출처: 3곳
   - vol5-14 / 응용 대화 1
+  - vol5-14 / 주요 단어
+  - vol5-18 / 묶음 단어 1
+- 상태: draft
 
 ### kemajuannya | /kəˈmadʒuanɲa/
 - 품사: 명사
 - 뜻:
   1. 진행
   2. 진척
-- 원형: kemajuan
-- 상태: draft
 - 출처: 1곳
   - vol4-07 / 응용 대화 1
+- 상태: draft
 
 ### kemampuan | /kəˈmampuan/
 - 품사: 명사
 - 뜻:
   1. 능력
-- 상태: draft
 - 출처: 1곳
   - vol7-17 / 기본 대화 1
+- 상태: draft
 
 ### kemarin | /kəˈmarin/
 - 품사: 부사
 - 뜻:
   1. 어제
-- 상태: draft
 - 출처: 18곳
   - vol1-07 / 기본 대화 1
   - vol1-11 / 응용 대화 1
@@ -1369,158 +1766,192 @@
   - vol7-13 / 응용 대화 1
   - vol7-15 / 응용 대화 1
   - vol7-18 / 응용 대화 1
+- 상태: draft
 
 ### kemasannya | /kəˈmasanɲa/
 - 품사: 명사
 - 뜻:
   1. 포장
   2. 포장지
-- 원형: kemasan
-- 상태: draft
 - 출처: 1곳
   - vol6-06 / 기본 대화 1
+- 상태: draft
 
 ### kembali | /kəmˈbali/
 - 품사: 동사
 - 뜻:
   1. 돌아오다
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 6곳
+- 출처: 9곳
+  - vol1-12 / 묶음 단어 2
   - vol1-16 / 기본 대화 1
   - vol2-04 / 응용 대화 1
+  - vol2-13 / 묶음 단어 2
   - vol2-16 / 기본 대화 1
+  - vol2-16 / 묶음 단어 1
   - vol6-04 / 기본 대화 1
   - vol7-08 / 기본 대화 1
   - vol7-18 / 기본 대화 1
+- 상태: draft
+
+### kembali seperti dulu | [kəmˈbali səˈperti ˈdulu]
+- 품사: 구
+- 뜻:
+  1. 예전처럼 돌아가다
+- 출처: 1곳
+  - vol7-18 / 묶음 단어 2
+- 상태: draft
 
 ### kembalian | /kəmbaˈlian/
 - 품사: 명사
 - 뜻:
   1. 거스름돈
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 1곳
+- 출처: 4곳
+  - vol1-06 / 묶음 단어 2
   - vol1-06 / 응용 대화 1
+  - vol1-08 / 묶음 단어 2
+  - vol3-11 / 묶음 단어 2
+- 상태: draft
 
 ### kembalikan | /kəmbaˈlikan/
 - 품사: 동사
 - 뜻:
   1. 돌려주다
   2. 반환하다
-- 원형: kembali
-- 상태: draft
 - 출처: 1곳
   - vol2-13 / 응용 대화 1
+- 상태: draft
 
 ### kemeja | /kəˈmedʒa/
 - 품사: 명사
 - 뜻:
   1. 셔츠
-- 어원: 포르투갈어계
-- 상태: draft
-- 출처: 3곳
+- 출처: 5곳
   - vol1-06 / 기본 대화 1
+  - vol1-06 / 주요 단어
   - vol1-17 / 기본 대화 1
+  - vol3-12 / 묶음 단어 1
   - vol3-12 / 응용 대화 1
+- 상태: draft
 
 ### kemejanya | /kəˈmedʒaɲa/
 - 품사: 명사
 - 뜻:
   1. 셔츠
-- 원형: kemeja
-- 상태: draft
 - 출처: 1곳
   - vol1-17 / 기본 대화 1
+- 상태: draft
 
 ### kemitraan | /kəmitˈraan/
 - 품사: 명사
 - 뜻:
   1. 파트너십
   2. 제휴
-- 어원: mitra
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
   - vol6-13 / 기본 대화 1
   - vol6-13 / 응용 대화 1
+  - vol6-13 / 주요 단어
+- 상태: draft
+
+### kemitraan strategis | [kəmitˈraan straˈteɡis]
+- 품사: 명사
+- 뜻:
+  1. 전략적 제휴
+- 출처: 1곳
+  - vol6-13 / 묶음 단어 1
+- 상태: draft
 
 ### kemudian | /kəˈmudian/
 - 품사: 부사
 - 뜻:
   1. 그다음
   2. 이후
-- 상태: draft
 - 출처: 2곳
   - vol7-03 / 응용 대화 1
   - vol7-07 / 기본 대화 1
+- 상태: draft
 
 ### kemungkinan | /kəˈmuŋkinan/
 - 품사: 명사
 - 뜻:
   1. 가능성
-- 상태: draft
 - 출처: 1곳
   - vol6-10 / 기본 대화 1
+- 상태: draft
+
+### kemungkinan ditanyakan | [kəmuŋˈkinan ditaˈnjakan]
+- 품사: 구
+- 뜻:
+  1. 질문될 가능성
+- 출처: 1곳
+  - vol8-07 / 묶음 단어 1
+- 상태: draft
 
 ### kenaikan | /kənaiˈkan/
 - 품사: 명사
 - 뜻:
   1. 인상
-- 어원: naik
-- 상태: draft
-- 출처: 6곳
+- 출처: 8곳
+  - vol3-20 / 묶음 단어 2
   - vol3-20 / 응용 대화 1
   - vol4-20 / 응용 대화 1
   - vol6-07 / 응용 대화 1
+  - vol6-07 / 주요 단어
   - vol6-08 / 응용 대화 1
   - vol8-03 / 기본 대화 1
   - vol8-04 / 기본 대화 1
+- 상태: draft
 
 ### kenal | /kəˈnal/
 - 품사: 동사
 - 뜻:
   1. 알다(사람을)
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 1곳
+- 출처: 4곳
+  - vol1-01 / 묶음 단어 2
   - vol3-10 / 기본 대화 1
+  - vol3-10 / 주요 단어
+  - vol4-01 / 묶음 단어 2
+- 상태: draft
 
 ### kenalan | /kəˈnalan/
 - 품사: 명사
 - 뜻:
   1. 지인
   2. 아는 사람
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 1곳
+- 출처: 3곳
+  - vol1-09 / 묶음 단어 1
+  - vol1-09 / 주요 단어
   - vol7-17 / 기본 대화 1
+- 상태: draft
 
 ### kenalkan | /kəˈnalkan/
 - 품사: 동사
 - 뜻:
   1. 소개하다
-- 어원: 인도네시아어
-- 원형: kenal
-- 상태: draft
-- 출처: 2곳
+- 출처: 4곳
   - vol1-09 / 기본 대화 1
+  - vol1-09 / 묶음 단어 2
   - vol3-10 / 기본 대화 1
+  - vol3-10 / 묶음 단어 2
+- 상태: draft
 
 ### kendala | /kənˈdala/
 - 품사: 명사
 - 뜻:
   1. 장애 요인·문제
-- 상태: draft
-- 출처: 2곳
+- 출처: 6곳
+  - vol4-03 / 묶음 단어 1
   - vol4-18 / 기본 대화 1
+  - vol4-18 / 주요 단어
   - vol4-19 / 기본 대화 1
+  - vol4-19 / 주요 단어
+  - vol5-07 / 묶음 단어 1
+- 상태: draft
 
 ### kepada | /kəˈpada/
 - 품사: 전치사
 - 뜻:
   1. ~에게
   2. ~에
-- 상태: draft
 - 출처: 13곳
   - vol5-09 / 기본 대화 1
   - vol5-16 / 응용 대화 1
@@ -1535,147 +1966,263 @@
   - vol7-11 / 응용 대화 1
   - vol8-09 / 기본 대화 1
   - vol8-16 / 기본 대화 1
+- 상태: draft
 
 ### kepala | /kəˈpala/
 - 품사: 명사
 - 뜻:
   1. 머리
-- 어원: 산스크리트어계
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
   - vol1-07 / 기본 대화 1
+  - vol1-07 / 묶음 단어 1
   - vol5-09 / 응용 대화 1
+- 상태: draft
+
+### kepala sekolah | [kəˈpala səˈkolah]
+- 품사: 명사구
+- 뜻:
+  1. 교장
+- 출처: 1곳
+  - vol3-16 / 묶음 단어 1
+- 상태: draft
 
 ### kependudukan | /kəpənduˈdukan/
 - 품사: 명사
 - 뜻:
   1. 주민 행정
   2. 인구
-- 어원: penduduk
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol3-06 / 기본 대화 1
+  - vol3-06 / 주요 단어
+- 상태: draft
 
 ### kepercayaan | /kəpərˈtʃajaan/
 - 품사: 명사
 - 뜻:
   1. 신뢰
   2. 믿음
-- 어원: percaya
-- 상태: draft
-- 출처: 7곳
+- 출처: 12곳
   - vol7-08 / 기본 대화 1
+  - vol7-08 / 묶음 단어 1
   - vol7-08 / 응용 대화 1
+  - vol7-08 / 주요 단어
   - vol7-17 / 기본 대화 1
   - vol7-17 / 응용 대화 1
+  - vol7-17 / 주요 단어
   - vol7-19 / 기본 대화 1
+  - vol7-19 / 주요 단어
   - vol7-20 / 기본 대화 1
   - vol7-20 / 응용 대화 1
+  - vol7-20 / 주요 단어
+- 상태: draft
+
+### kepercayaan yang tumbuh | [kəpərˈtʃajaan jaŋ ˈtumbuh]
+- 품사: 명사
+- 뜻:
+  1. 자라난 신뢰
+- 출처: 1곳
+  - vol7-20 / 묶음 단어 1
+- 상태: draft
 
 ### kepercayaannya | /kəpərˈtʃajaanɲa/
 - 품사: 명사
 - 뜻:
   1. 신뢰
   2. 믿음
-- 원형: kepercayaan
-- 상태: draft
 - 출처: 1곳
   - vol4-10 / 응용 대화 1
+- 상태: draft
 
 ### keperluan | /kəpərˈluan/
 - 품사: 명사
 - 뜻:
   1. 필요
   2. 용무
-- 상태: draft
 - 출처: 1곳
   - vol4-16 / 응용 대화 1
+- 상태: draft
 
 ### kepuasan | /kəpuˈasan/
 - 품사: 명사
 - 뜻:
   1. 만족
   2. 만족도
-- 어원: puas
-- 상태: draft
-- 출처: 3곳
+- 출처: 4곳
   - vol4-18 / 응용 대화 1
   - vol5-10 / 기본 대화 1
   - vol6-14 / 응용 대화 1
+  - vol6-14 / 주요 단어
+- 상태: draft
 
 ### kepulangan | /kəpuˈlaŋan/
 - 품사: 명사
 - 뜻:
   1. 귀국
   2. 귀환
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol4-17 / 기본 대화 1
+  - vol4-17 / 주요 단어
+- 상태: draft
 
 ### keputusan | /kəpuˈtusan/
 - 품사: 명사
 - 뜻:
   1. 결정
-- 어원: putus
-- 상태: draft
-- 출처: 8곳
+- 출처: 13곳
   - vol5-11 / 기본 대화 1
   - vol5-15 / 기본 대화 1
+  - vol5-15 / 주요 단어
   - vol7-10 / 기본 대화 1
+  - vol7-10 / 묶음 단어 1
   - vol7-10 / 응용 대화 1
+  - vol7-10 / 주요 단어
   - vol7-15 / 기본 대화 1
+  - vol7-15 / 주요 단어
   - vol8-11 / 기본 대화 1
   - vol8-15 / 기본 대화 1
   - vol8-15 / 응용 대화 1
+  - vol8-15 / 주요 단어
+- 상태: draft
+
+### keputusan bersama | [kəpuˈtusan bərˈsama]
+- 품사: 구
+- 뜻:
+  1. 공동 결정
+- 출처: 1곳
+  - vol7-16 / 묶음 단어 1
+- 상태: draft
+
+### keputusan bulat | [kəpuˈtusan ˈbulat]
+- 품사: 구
+- 뜻:
+  1. 만장일치 결정
+- 출처: 1곳
+  - vol8-15 / 묶음 단어 1
+- 상태: draft
+
+### kerabat | [kəˈrabat]
+- 품사: 명사
+- 뜻:
+  1. 친척
+- 출처: 1곳
+  - vol1-09 / 묶음 단어 1
+- 상태: draft
+
+### keraguan | [kəraˈɡuan]
+- 품사: 명사
+- 뜻:
+  1. 의구심, 의심
+- 출처: 2곳
+  - vol6-03 / 묶음 단어 1
+  - vol7-08 / 묶음 단어 1
+- 상태: draft
+
+### kerahasiaan | [kərahaˈsiaan]
+- 품사: 명사
+- 뜻:
+  1. 기밀성, 비밀 유지
+- 출처: 2곳
+  - vol7-11 / 묶음 단어 1
+  - vol7-11 / 주요 단어
+- 상태: draft
+
+### keran | [kəˈran]
+- 품사: 명사
+- 뜻:
+  1. 수도꼭지
+- 출처: 1곳
+  - vol3-08 / 묶음 단어 1
+- 상태: draft
+
+### keranjang | [kəˈrandʒaŋ]
+- 품사: 명사
+- 뜻:
+  1. 바구니
+- 출처: 1곳
+  - vol3-11 / 묶음 단어 1
+- 상태: draft
 
 ### keras | /kəˈras/
 - 품사: 형용사
 - 뜻:
   1. 단단한
   2. 강한
-- 상태: draft
 - 출처: 2곳
   - vol3-19 / 기본 대화 1
   - vol7-18 / 응용 대화 1
+- 상태: draft
 
 ### kereta | /kəˈrɛta/
 - 품사: 명사
 - 뜻:
   1. 기차
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 6곳
+- 출처: 8곳
+  - vol1-04 / 묶음 단어 1
   - vol2-03 / 기본 대화 1
   - vol2-03 / 응용 대화 1
+  - vol2-03 / 주요 단어
   - vol2-11 / 응용 대화 1
   - vol2-12 / 기본 대화 1
   - vol2-12 / 응용 대화 1
   - vol2-15 / 기본 대화 1
+- 상태: draft
+
+### kereta antarterminal | [kəˈrɛta antartərˈminal]
+- 품사: 명사구
+- 뜻:
+  1. 터미널 간 열차
+- 출처: 1곳
+  - vol2-03 / 묶음 단어 1
+- 상태: draft
+
+### kereta api | [kəˈrɛta ˈapi]
+- 품사: 명사구
+- 뜻:
+  1. 기차
+- 출처: 2곳
+  - vol2-12 / 묶음 단어 1
+  - vol2-12 / 주요 단어
+- 상태: draft
+
+### kereta bandara | [kəˈrɛta banˈdara]
+- 품사: 명사구
+- 뜻:
+  1. 공항 철도
+- 출처: 1곳
+  - vol2-06 / 묶음 단어 1
+- 상태: draft
+
+### kereta bawah tanah | [kəˈrɛta ˈbawah ˈtanah]
+- 품사: 명사구
+- 뜻:
+  1. 지하철
+- 출처: 1곳
+  - vol2-11 / 묶음 단어 1
+- 상태: draft
 
 ### keretanya | /kəˈrɛtaɲa/
 - 품사: 명사
 - 뜻:
   1. 기차
-- 원형: kereta
-- 상태: draft
 - 출처: 1곳
   - vol2-11 / 응용 대화 1
+- 상태: draft
 
 ### kering | /ˈkərɪŋ/
 - 품사: 형용사
 - 뜻:
   1. 건조한
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 1곳
+- 출처: 3곳
+  - vol1-11 / 묶음 단어 1
   - vol3-13 / 응용 대화 1
+  - vol3-13 / 주요 단어
+- 상태: draft
 
 ### kerja | /kərˈdʒa/
 - 품사: 동사·명사
 - 뜻:
   1. 일하다
   2. 일
-- 상태: draft
 - 출처: 35곳
   - vol3-01 / 기본 대화 1
   - vol3-05 / 기본 대화 1
@@ -1712,450 +2259,688 @@
   - vol7-14 / 기본 대화 1
   - vol7-19 / 응용 대화 1
   - vol7-20 / 응용 대화 1
+- 상태: draft
+
+### kerja dari rumah | [kərˈdʒa ˈdari ˈrumah]
+- 품사: 명사구
+- 뜻:
+  1. 재택근무
+- 출처: 1곳
+  - vol4-16 / 묶음 단어 1
+- 상태: draft
+
+### kerja jarak jauh | [kərˈdʒa ˈdʒarak ˈdʒauh]
+- 품사: 명사구
+- 뜻:
+  1. 원격 근무
+- 출처: 1곳
+  - vol4-16 / 묶음 단어 1
+- 상태: draft
+
+### kerja sama | [kərˈdʒa ˈsama]
+- 품사: 명사구
+- 뜻:
+  1. 협업
+- 출처: 3곳
+  - vol4-08 / 묶음 단어 1
+  - vol5-03 / 묶음 단어 1
+  - vol6-13 / 주요 단어
+- 상태: draft
 
 ### kertas | /kərˈtas/
 - 품사: 명사
 - 뜻:
   1. 종이
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol3-07 / 기본 대화 1
+  - vol3-07 / 묶음 단어 1
+- 상태: draft
 
 ### kerugian | /kəˈruɡian/
 - 품사: 명사
 - 뜻:
   1. 손실
   2. 손해
-- 어원: rugi
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
   - vol6-18 / 기본 대화 1
   - vol6-18 / 응용 대화 1
+  - vol6-18 / 주요 단어
+- 상태: draft
+
+### kerugian bersama | [kəˈruɡian bərˈsama]
+- 품사: 명사
+- 뜻:
+  1. 공동 손실
+- 출처: 1곳
+  - vol6-18 / 묶음 단어 1
+- 상태: draft
 
 ### kerusakan | /kəruˈsakan/
 - 품사: 명사
 - 뜻:
   1. 고장
   2. 손상
-- 어원: rusak
-- 상태: draft
-- 출처: 1곳
+- 출처: 3곳
   - vol3-01 / 응용 대화 1
+  - vol3-01 / 주요 단어
+  - vol6-06 / 주요 단어
+- 상태: draft
+
+### kesabaran | [kəsaˈbaran]
+- 품사: 명사
+- 뜻:
+  1. 인내, 참을성
+- 출처: 1곳
+  - vol7-12 / 묶음 단어 2
+- 상태: draft
 
 ### kesabarannya | /kəsaˈbaranɲa/
 - 품사: 명사
 - 뜻:
   1. 인내심
-- 원형: kesabaran
-- 상태: draft
 - 출처: 1곳
   - vol7-12 / 응용 대화 1
+- 상태: draft
 
 ### kesadaran | /kəsaˈdaran/
 - 품사: 명사
 - 뜻:
   1. 의식
   2. 자각
-- 상태: draft
 - 출처: 1곳
   - vol6-16 / 기본 대화 1
+- 상태: draft
 
 ### kesal | /kəˈsal/
 - 품사: 형용사
 - 뜻:
   1. 짜증 난
-- 어원: kesal
-- 상태: draft
-- 출처: 1곳
+- 출처: 4곳
+  - vol7-06 / 묶음 단어 1
   - vol7-06 / 응용 대화 1
+  - vol7-13 / 묶음 단어 1
+  - vol7-13 / 주요 단어
+- 상태: draft
 
 ### kesalahan | /kəsaˈlahan/
 - 품사: 명사
 - 뜻:
   1. 오류
-- 어원: salah
-- 상태: draft
-- 출처: 2곳
+- 출처: 4곳
   - vol4-07 / 응용 대화 1
+  - vol5-12 / 묶음 단어 1
   - vol7-05 / 기본 대화 1
+  - vol7-05 / 주요 단어
+- 상태: draft
+
+### kesalahan kami | [kəsaˈlahan ˈkami]
+- 품사: 표현
+- 뜻:
+  1. 저희 잘못입니다
+- 출처: 1곳
+  - vol4-07 / 묶음 단어 2
+- 상태: draft
 
 ### kesalahpahaman | /kəsalahpaˈhaman/
 - 품사: 명사
 - 뜻:
   1. 오해
-- 어원: salah, paham
-- 상태: draft
-- 출처: 1곳
+- 출처: 5곳
+  - vol3-19 / 묶음 단어 1
+  - vol5-19 / 묶음 단어 1
   - vol7-02 / 기본 대화 1
+  - vol7-02 / 묶음 단어 1
+  - vol7-02 / 주요 단어
+- 상태: draft
+
+### kesan terakhir | [kəˈsan tərˈakhir]
+- 품사: 구
+- 뜻:
+  1. 마지막 인상
+- 출처: 1곳
+  - vol8-16 / 묶음 단어 1
+- 상태: draft
 
 ### keseluruhan | /kəsəˈluruhan/
 - 품사: 명사
 - 뜻:
   1. 전체
   2. 전부
-- 상태: draft
 - 출처: 1곳
   - vol4-10 / 기본 대화 1
+- 상태: draft
 
 ### kesempatan | /kəsəmˈpatan/
 - 품사: 명사
 - 뜻:
   1. 기회
-- 어원: sempat
-- 상태: draft
-- 출처: 6곳
+- 출처: 9곳
   - vol4-13 / 기본 대화 1
   - vol7-01 / 응용 대화 1
+  - vol7-01 / 주요 단어
   - vol7-08 / 기본 대화 1
+  - vol7-08 / 묶음 단어 1
   - vol7-18 / 기본 대화 1
   - vol7-18 / 응용 대화 1
+  - vol7-18 / 주요 단어
   - vol8-16 / 기본 대화 1
+- 상태: draft
+
+### kesenjangan pandangan | [kəsənˈdʒaŋan panˈdaŋan]
+- 품사: 구
+- 뜻:
+  1. 관점 격차
+- 출처: 1곳
+  - vol8-13 / 묶음 단어 1
+- 상태: draft
 
 ### kesepahaman | /kəsəpaˈhaman/
 - 품사: 명사
 - 뜻:
   1. 상호 이해
   2. 합의
-- 어원: paham
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
+  - vol6-05 / 묶음 단어 2
   - vol6-13 / 응용 대화 1
+- 상태: draft
 
 ### kesepakatan | /kəsəpaˈkatan/
 - 품사: 명사
 - 뜻:
   1. 합의
-- 어원: sepakat
-- 상태: draft
-- 출처: 11곳
+- 출처: 32곳
+  - vol3-09 / 묶음 단어 2
   - vol3-09 / 응용 대화 1
+  - vol3-20 / 묶음 단어 2
   - vol4-11 / 기본 대화 1
+  - vol4-11 / 주요 단어
+  - vol5-10 / 묶음 단어 1
   - vol5-13 / 응용 대화 1
+  - vol5-13 / 주요 단어
   - vol5-16 / 응용 대화 1
+  - vol5-16 / 주요 단어
   - vol5-19 / 응용 대화 1
+  - vol5-19 / 주요 단어
+  - vol6-01 / 주요 단어
+  - vol6-04 / 주요 단어
+  - vol6-06 / 묶음 단어 2
+  - vol6-09 / 묶음 단어 2
+  - vol6-11 / 묶음 단어 2
   - vol6-19 / 응용 대화 1
+  - vol6-19 / 주요 단어
+  - vol6-20 / 주요 단어
+  - vol7-03 / 묶음 단어 2
   - vol7-03 / 응용 대화 1
+  - vol7-03 / 주요 단어
+  - vol7-07 / 묶음 단어 1
+  - vol7-16 / 묶음 단어 1
   - vol7-16 / 응용 대화 1
+  - vol7-16 / 주요 단어
   - vol7-20 / 기본 대화 1
+  - vol7-20 / 주요 단어
   - vol8-18 / 기본 대화 1
   - vol8-18 / 응용 대화 1
+  - vol8-18 / 주요 단어
+- 상태: draft
+
+### kesepakatan awal | [kəsəpaˈkatan ˈawal]
+- 품사: 구
+- 뜻:
+  1. 초기 합의
+- 출처: 1곳
+  - vol8-12 / 묶음 단어 1
+- 상태: draft
+
+### kesepakatan bersama | [kəsəpaˈkatan bərˈsama]
+- 품사: 명사구
+- 뜻:
+  1. 상호 합의
+- 출처: 1곳
+  - vol4-18 / 묶음 단어 2
+- 상태: draft
 
 ### kesimpulan | /kəsimˈpulan/
 - 품사: 명사
 - 뜻:
   1. 결론
   2. 요약
-- 어원: simpul
-- 상태: draft
-- 출처: 8곳
+- 출처: 15곳
+  - vol5-07 / 묶음 단어 2
+  - vol5-15 / 묶음 단어 1
+  - vol6-20 / 묶음 단어 1
   - vol7-03 / 기본 대화 1
   - vol7-09 / 응용 대화 1
   - vol7-15 / 기본 대화 1
+  - vol8-04 / 주요 단어
   - vol8-08 / 기본 대화 1
+  - vol8-08 / 주요 단어
   - vol8-10 / 응용 대화 1
+  - vol8-10 / 주요 단어
   - vol8-15 / 기본 대화 1
   - vol8-15 / 응용 대화 1
+  - vol8-15 / 주요 단어
   - vol8-19 / 응용 대화 1
+- 상태: draft
+
+### kesimpulan bersama | [kəsimˈpulan bərˈsama]
+- 품사: 구
+- 뜻:
+  1. 공동 결론
+- 출처: 1곳
+  - vol8-15 / 묶음 단어 1
+- 상태: draft
+
+### kesimpulan logis | [kəsimˈpulan ˈloɡis]
+- 품사: 구
+- 뜻:
+  1. 논리적 결론
+- 출처: 1곳
+  - vol8-10 / 묶음 단어 1
+- 상태: draft
+
+### kesimpulannya | [kəsimˈpulanɲa]
+- 품사: 구
+- 뜻:
+  1. 결론적으로
+- 출처: 2곳
+  - vol8-04 / 묶음 단어 2
+  - vol8-13 / 묶음 단어 2
+- 상태: draft
+
+### kesinambungan | [kəsinamˈbuŋan]
+- 품사: 명사
+- 뜻:
+  1. 지속성
+- 출처: 1곳
+  - vol5-20 / 묶음 단어 1
+- 상태: draft
+
+### kesukaan | [kəˈsukaan]
+- 품사: 명사
+- 뜻:
+  1. 좋아하는 것
+- 출처: 1곳
+  - vol1-10 / 묶음 단어 2
+- 상태: draft
 
 ### ketahui | /kətaˈhui/
 - 품사: 동사
 - 뜻:
   1. 알다
   2. 알아내다
-- 원형: tahu
-- 상태: draft
 - 출처: 2곳
   - vol2-08 / 기본 대화 1
   - vol7-15 / 응용 대화 1
+- 상태: draft
 
 ### ketat | /kəˈtat/
 - 품사: 형용사
 - 뜻:
   1. 엄격한
   2. 꽉 끼는
-- 상태: draft
 - 출처: 1곳
   - vol8-20 / 응용 대화 1
+- 상태: draft
+
+### ketegangan | [kətəˈŋaŋan]
+- 품사: 명사
+- 뜻:
+  1. 긴장
+- 출처: 2곳
+  - vol5-19 / 묶음 단어 1
+  - vol7-03 / 묶음 단어 1
+- 상태: draft
 
 ### ketemu | /kəˈtəmu/
 - 품사: 동사
 - 뜻:
   1. 만나다
   2. 찾다
-- 상태: draft
 - 출처: 1곳
   - vol1-20 / 응용 대화 1
+- 상태: draft
 
 ### ketentuan | /kətənˈtuan/
 - 품사: 명사
 - 뜻:
   1. 규정
   2. 조항
-- 어원: tentu
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
+  - vol6-01 / 묶음 단어 1
   - vol6-11 / 기본 대화 1
   - vol8-05 / 응용 대화 1
+- 상태: draft
+
+### ketentuan pembayaran | [kətənˈtuan pəmbaˈjaran]
+- 품사: 명사
+- 뜻:
+  1. 결제 조건
+- 출처: 1곳
+  - vol6-11 / 주요 단어
+- 상태: draft
 
 ### keterampilan | /kətəramˈpilan/
 - 품사: 명사
 - 뜻:
   1. 기술
   2. 역량
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol4-18 / 응용 대화 1
+  - vol4-18 / 주요 단어
+- 상태: draft
 
 ### keterangan | /kətəraŋˈan/
 - 품사: 명사
 - 뜻:
   1. 설명
   2. 확인서
-- 어원: terang
-- 상태: draft
-- 출처: 5곳
+- 출처: 9곳
+  - vol2-17 / 묶음 단어 2
   - vol3-05 / 기본 대화 1
   - vol3-06 / 기본 대화 1
   - vol3-06 / 응용 대화 1
+  - vol3-06 / 주요 단어
   - vol4-03 / 기본 대화 1
+  - vol7-15 / 묶음 단어 1
   - vol7-15 / 응용 대화 1
+  - vol7-15 / 주요 단어
+- 상태: draft
 
 ### keterbatasan | /kətərbaˈtasan/
 - 품사: 명사
 - 뜻:
   1. 한계
   2. 제약
-- 상태: draft
 - 출처: 1곳
   - vol4-18 / 기본 대화 1
+- 상태: draft
 
 ### keterbukaan | /kətərbuˈkaan/
 - 품사: 명사
 - 뜻:
   1. 개방성
   2. 투명성
-- 상태: draft
 - 출처: 1곳
   - vol8-11 / 응용 대화 1
+- 상태: draft
 
 ### keterlambatan | /kətərlamˈbatan/
 - 품사: 명사
 - 뜻:
   1. 지연
-- 상태: draft
-- 출처: 7곳
+- 출처: 12곳
   - vol4-07 / 응용 대화 1
+  - vol4-07 / 주요 단어
   - vol4-11 / 응용 대화 1
+  - vol4-11 / 주요 단어
   - vol5-02 / 응용 대화 1
+  - vol6-02 / 묶음 단어 1
+  - vol6-04 / 묶음 단어 1
   - vol6-04 / 응용 대화 1
+  - vol6-08 / 주요 단어
   - vol6-11 / 응용 대화 1
   - vol6-12 / 기본 대화 1
   - vol6-12 / 응용 대화 1
+- 상태: draft
+
+### keterlibatan audiens | [kətərliˈbatən ˈaudjəns]
+- 품사: 구
+- 뜻:
+  1. 청중 참여
+- 출처: 1곳
+  - vol8-09 / 묶음 단어 1
+- 상태: draft
 
 ### ketersediaan | /kətərˈsədiaan/
 - 품사: 명사
 - 뜻:
   1. 가용성
   2. 확보 가능 여부
-- 어원: sedia
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
   - vol6-04 / 기본 대화 1
+  - vol6-04 / 주요 단어
   - vol6-09 / 응용 대화 1
+- 상태: draft
+
+### ketidakadilan | [kətiˌdakaˈdilan]
+- 품사: 명사
+- 뜻:
+  1. 불공정
+- 출처: 1곳
+  - vol5-19 / 묶음 단어 1
+- 상태: draft
 
 ### ketidaknyamanan | /kətiˌdakɲaˈmanan/
 - 품사: 명사
 - 뜻:
   1. 불편
-- 어원: nyaman
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
+  - vol2-05 / 묶음 단어 2
   - vol2-05 / 응용 대화 1
+- 상태: draft
 
 ### ketidaknyamanannya | /kətiˌdakɲaˈmananɲa/
 - 품사: 명사
 - 뜻:
   1. 그 불편함
-- 원형: ketidaknyamanan
-- 상태: draft
 - 출처: 1곳
   - vol7-12 / 응용 대화 1
+- 상태: draft
+
+### ketidaksepakatan | [kətidak səpaˈkatan]
+- 품사: 명사
+- 뜻:
+  1. 의견 불일치
+- 출처: 1곳
+  - vol8-05 / 묶음 단어 1
+- 상태: draft
+
+### ketidaksesuaian | [kətidak səsuˈaian]
+- 품사: 명사
+- 뜻:
+  1. 부적합
+- 출처: 2곳
+  - vol6-05 / 묶음 단어 1
+  - vol6-06 / 묶음 단어 1
+- 상태: draft
+
+### ketidaksetujuan | [kətidak səˈtudʒuan]
+- 품사: 명사
+- 뜻:
+  1. 반대, 동의하지 않음
+- 출처: 1곳
+  - vol6-03 / 묶음 단어 1
+- 상태: draft
 
 ### ketiga | /kəˈtiɡa/
 - 품사: 수사
 - 뜻:
   1. 세 번째
   2. 셋째
-- 상태: draft
 - 출처: 1곳
   - vol8-13 / 응용 대화 1
+- 상태: draft
 
 ### ketinggalan | /kətiŋˈɡalan/
 - 품사: 동사
 - 뜻:
   1. 뒤처지다
   2. 놓치다
-- 원형: tinggal
-- 상태: draft
 - 출처: 1곳
   - vol2-18 / 응용 대화 1
+- 상태: draft
+
+### ketulusan | [kətuˈlusan]
+- 품사: 명사
+- 뜻:
+  1. 진심
+- 출처: 1곳
+  - vol7-08 / 묶음 단어 1
+- 상태: draft
 
 ### keuangan | /kəuˈaŋan/
 - 품사: 명사
 - 뜻:
   1. 재정
   2. 금융
-- 상태: draft
 - 출처: 4곳
   - vol4-17 / 응용 대화 1
   - vol5-07 / 기본 대화 1
   - vol5-12 / 기본 대화 1
   - vol8-02 / 기본 대화 1
+- 상태: draft
 
 ### keunggulan | /kəuŋˈɡulan/
 - 품사: 명사
 - 뜻:
   1. 강점
   2. 우위
-- 어원: unggul
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
   - vol6-14 / 기본 대화 1
   - vol6-14 / 응용 대화 1
+  - vol6-14 / 주요 단어
+- 상태: draft
 
 ### keuntungan | /kəunˈtuŋan/
 - 품사: 명사
 - 뜻:
   1. 이익
   2. 수익
-- 어원: untung
-- 상태: draft
-- 출처: 3곳
+- 출처: 4곳
   - vol6-13 / 응용 대화 1
   - vol6-17 / 기본 대화 1
   - vol6-17 / 응용 대화 1
+  - vol6-17 / 주요 단어
+- 상태: draft
 
 ### khawatir | /xaˈwatir/
 - 품사: 형용사
 - 뜻:
   1. 걱정하는
-- 어원: khawatir
-- 상태: draft
-- 출처: 5곳
+- 출처: 6곳
   - vol1-16 / 기본 대화 1
   - vol2-03 / 응용 대화 1
   - vol6-03 / 응용 대화 1
   - vol7-11 / 응용 대화 1
   - vol7-14 / 기본 대화 1
+  - vol7-14 / 주요 단어
+- 상태: draft
 
 ### khusus | /ˈxusus/
 - 품사: 형용사
 - 뜻:
   1. 전용의
   2. 특별한
-- 상태: draft
-- 출처: 7곳
+- 출처: 8곳
   - vol2-05 / 응용 대화 1
+  - vol3-07 / 묶음 단어 2
   - vol3-07 / 응용 대화 1
   - vol3-14 / 응용 대화 1
   - vol6-09 / 기본 대화 1
   - vol6-15 / 기본 대화 1
   - vol7-17 / 응용 대화 1
   - vol8-07 / 응용 대화 1
+- 상태: draft
 
 ### kilat | /ˈkilat/
 - 품사: 형용사
 - 뜻:
   1. 급행의
   2. 번개 같은
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
+  - vol3-12 / 묶음 단어 2
   - vol3-12 / 응용 대화 1
+- 상태: draft
 
 ### kilo | /ˈkilo/
 - 품사: 명사
 - 뜻:
   1. 킬로그램
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol3-12 / 기본 대화 1
+  - vol3-12 / 주요 단어
+- 상태: draft
 
 ### kilogram | /kiloˈɡram/
 - 품사: 명사
 - 뜻:
   1. 킬로그램
-- 상태: draft
 - 출처: 2곳
   - vol2-01 / 기본 대화 1
   - vol2-01 / 응용 대화 1
+- 상태: draft
 
 ### kim | /kim/
 - 품사: 고유명사
 - 뜻:
   1. 김(한국 성씨)
-- 상태: draft
 - 출처: 2곳
   - vol1-05 / 기본 대화 1
   - vol2-09 / 기본 대화 1
+- 상태: draft
 
 ### kinerja | /kiˈnərdʒa/
 - 품사: 명사
 - 뜻:
   1. 성과
   2. 업무 성과
-- 상태: draft
-- 출처: 2곳
+- 출처: 4곳
   - vol4-18 / 기본 대화 1
+  - vol4-18 / 주요 단어
   - vol4-20 / 기본 대화 1
+  - vol4-20 / 주요 단어
+- 상태: draft
 
 ### kini | /ˈkini/
 - 품사: 부사
 - 뜻:
   1. 지금
   2. 이제
-- 상태: draft
 - 출처: 1곳
   - vol5-02 / 기본 대화 1
+- 상태: draft
 
 ### kira | /ˈkira/
 - 품사: 동사
 - 뜻:
   1. 생각하다
   2. 추정하다
-- 상태: draft
 - 출처: 5곳
   - vol1-03 / 기본 대화 1
   - vol1-03 / 응용 대화 1
   - vol3-09 / 기본 대화 1
   - vol7-12 / 응용 대화 1
   - vol7-14 / 응용 대화 1
+- 상태: draft
 
 ### kiri | /ˈkiri/
 - 품사: 명사
 - 뜻:
   1. 왼쪽
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 7곳
+- 출처: 9곳
   - vol1-03 / 기본 대화 1
   - vol1-03 / 응용 대화 1
+  - vol1-03 / 주요 단어
   - vol1-14 / 응용 대화 1
   - vol1-16 / 기본 대화 1
   - vol2-02 / 응용 대화 1
   - vol2-13 / 응용 대화 1
   - vol2-14 / 기본 대화 1
+  - vol2-14 / 주요 단어
+- 상태: draft
 
 ### kirim | /ˈkirim/
 - 품사: 동사
 - 뜻:
   1. 보내다
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 29곳
+- 출처: 32곳
+  - vol1-14 / 묶음 단어 2
   - vol3-02 / 기본 대화 1
+  - vol3-08 / 묶음 단어 2
   - vol3-08 / 응용 대화 1
   - vol4-01 / 기본 대화 1
   - vol4-01 / 응용 대화 1
+  - vol4-01 / 주요 단어
   - vol4-03 / 기본 대화 1
   - vol4-03 / 응용 대화 1
   - vol4-04 / 기본 대화 1
@@ -2181,23 +2966,22 @@
   - vol7-12 / 응용 대화 1
   - vol8-06 / 응용 대화 1
   - vol8-13 / 응용 대화 1
+- 상태: draft
 
 ### kiriman | /kiˈriman/
 - 품사: 명사
 - 뜻:
   1. 소포
   2. 발송물
-- 상태: draft
 - 출처: 2곳
   - vol6-06 / 기본 대화 1
   - vol6-06 / 응용 대화 1
+- 상태: draft
 
 ### kirimkan | /kiˈrimkan/
 - 품사: 동사
 - 뜻:
   1. 보내 주다
-- 원형: kirim
-- 상태: draft
 - 출처: 10곳
   - vol4-07 / 기본 대화 1
   - vol4-09 / 기본 대화 1
@@ -2209,21 +2993,21 @@
   - vol6-16 / 기본 대화 1
   - vol6-17 / 기본 대화 1
   - vol6-19 / 기본 대화 1
+- 상태: draft
 
 ### kisaran | /kiˈsaran/
 - 품사: 명사
 - 뜻:
   1. 범위
   2. 대략
-- 상태: draft
 - 출처: 1곳
   - vol4-13 / 응용 대화 1
+- 상태: draft
 
 ### kita | /ˈkita/
 - 품사: 대명사
 - 뜻:
   1. 우리
-- 상태: draft
 - 출처: 114곳
   - vol1-11 / 응용 대화 1
   - vol1-12 / 기본 대화 1
@@ -2339,61 +3123,204 @@
   - vol8-18 / 기본 대화 1
   - vol8-18 / 응용 대화 1
   - vol8-20 / 기본 대화 1
+- 상태: draft
+
+### kita bahas bersama | [kiˈta baˈhas bərˈsama]
+- 품사: 표현
+- 뜻:
+  1. 함께 논의합시다
+- 출처: 1곳
+  - vol4-14 / 묶음 단어 2
+- 상태: draft
+
+### kita cari jalan tengah | [ˈkita ˈtʃari dʒaˈlan təˈŋah]
+- 품사: 구
+- 뜻:
+  1. 절충점을 찾읍시다
+- 출처: 1곳
+  - vol8-11 / 묶음 단어 2
+- 상태: draft
+
+### kita cek bersama | [ˈkita tʃɛk bərˈsama]
+- 품사: 표현
+- 뜻:
+  1. 같이 확인하죠
+- 출처: 1곳
+  - vol4-03 / 묶음 단어 2
+- 상태: draft
+
+### kita evaluasi bersama | [kiˈta ɛvaluˈasi bərˈsama]
+- 품사: 표현
+- 뜻:
+  1. 함께 평가합시다
+- 출처: 1곳
+  - vol4-15 / 묶음 단어 2
+- 상태: draft
+
+### kita hampir selesai | [ˈkita ˈhampir səˈləsai]
+- 품사: 구
+- 뜻:
+  1. 거의 끝났습니다
+- 출처: 1곳
+  - vol8-08 / 묶음 단어 2
+- 상태: draft
+
+### kita mulai | [ˈkita muˈlai]
+- 품사: 구
+- 뜻:
+  1. 시작합시다
+- 출처: 1곳
+  - vol8-20 / 묶음 단어 2
+- 상태: draft
+
+### kita mulai sekarang | [ˈkita ˈmulai səˈkaraŋ]
+- 품사: 구
+- 뜻:
+  1. 지금 시작합니다
+- 출처: 1곳
+  - vol8-12 / 묶음 단어 2
+- 상태: draft
+
+### kita perlu mempercepat | [ˈkita ˈpərlu məmpərˈtʃepat]
+- 품사: 구
+- 뜻:
+  1. 서둘러야 합니다
+- 출처: 1곳
+  - vol8-08 / 묶음 단어 2
+- 상태: draft
+
+### kita perlu menyusun | [kiˈta ˈpərlu məɲˈusun]
+- 품사: 표현
+- 뜻:
+  1. 우리는 마련해야 합니다
+- 출처: 1곳
+  - vol4-15 / 묶음 단어 2
+- 상태: draft
+
+### kita sepakati | [ˈkita səpaˈkati]
+- 품사: 구
+- 뜻:
+  1. 우리가 합의하다
+- 출처: 3곳
+  - vol7-16 / 묶음 단어 2
+  - vol8-15 / 묶음 단어 2
+  - vol8-18 / 묶음 단어 2
+- 상태: draft
+
+### kita targetkan | [ˈkita ˈtarɡɛtkan]
+- 품사: 구
+- 뜻:
+  1. 목표로 삼다
+- 출처: 1곳
+  - vol8-20 / 묶음 단어 2
+- 상태: draft
+
+### kita tinjau kembali | [ˈkita ˈtindʒau kəmˈbali]
+- 품사: 구
+- 뜻:
+  1. 다시 검토합시다
+- 출처: 1곳
+  - vol8-12 / 묶음 단어 2
+- 상태: draft
+
+### kita tunda dulu | [ˈkita ˈtunda ˈdulu]
+- 품사: 표현
+- 뜻:
+  1. 일단 미루죠
+- 출처: 1곳
+  - vol4-02 / 묶음 단어 2
+- 상태: draft
+
+### kita tutup bagian ini | [ˈkita ˈtutup baˈɡian ˈini]
+- 품사: 구
+- 뜻:
+  1. 이 부분을 마무리합시다
+- 출처: 1곳
+  - vol8-08 / 묶음 단어 2
+- 상태: draft
 
 ### kitas | /ˈkitas/
 - 품사: 명사
 - 뜻:
   1. 체류 허가증
-- 상태: draft
-- 출처: 4곳
+- 출처: 5곳
   - vol3-04 / 기본 대화 1
   - vol3-05 / 기본 대화 1
+  - vol3-05 / 묶음 단어 2
   - vol3-06 / 기본 대화 1
   - vol3-06 / 응용 대화 1
+- 상태: draft
 
 ### klaim | /ˈklaim/
 - 품사: 명사
 - 뜻:
   1. 청구
   2. 수령
-- 상태: draft
-- 출처: 3곳
+- 출처: 8곳
+  - vol2-05 / 주요 단어
   - vol2-17 / 응용 대화 1
+  - vol2-18 / 묶음 단어 2
+  - vol3-17 / 묶음 단어 1
   - vol6-14 / 응용 대화 1
+  - vol6-14 / 주요 단어
   - vol8-10 / 기본 대화 1
+  - vol8-10 / 주요 단어
+- 상태: draft
+
+### klaim utama | [ˈklaim uˈtama]
+- 품사: 구
+- 뜻:
+  1. 핵심 주장
+- 출처: 1곳
+  - vol8-10 / 묶음 단어 1
+- 상태: draft
 
 ### klaimnya | /ˈklaimɲa/
 - 품사: 명사
 - 뜻:
   1. 그 청구
-- 원형: klaim
-- 상태: draft
 - 출처: 1곳
   - vol3-17 / 응용 대화 1
+- 상태: draft
+
+### klarifikasi | [klarifiˈkasi]
+- 품사: 명사
+- 뜻:
+  1. 확인, 해명
+- 출처: 1곳
+  - vol5-17 / 묶음 단어 2
+- 상태: draft
 
 ### klausul | /ˈklausul/
 - 품사: 명사
 - 뜻:
   1. 계약 조항
-- 상태: draft
-- 출처: 5곳
+- 출처: 12곳
+  - vol4-11 / 묶음 단어 1
+  - vol6-01 / 묶음 단어 1
+  - vol6-07 / 묶음 단어 1
   - vol6-10 / 응용 대화 1
+  - vol6-10 / 주요 단어
   - vol6-12 / 기본 대화 1
   - vol6-12 / 응용 대화 1
+  - vol6-12 / 주요 단어
+  - vol6-15 / 묶음 단어 1
   - vol6-19 / 기본 대화 1
   - vol6-19 / 응용 대화 1
+  - vol6-19 / 주요 단어
+- 상태: draft
 
 ### klien | /ˈklien/
 - 품사: 명사
 - 뜻:
   1. 고객
   2. 의뢰인
-- 상태: draft
-- 출처: 13곳
+- 출처: 14곳
   - vol4-13 / 기본 대화 1
   - vol4-17 / 응용 대화 1
   - vol4-18 / 응용 대화 1
   - vol5-01 / 기본 대화 1
+  - vol5-01 / 주요 단어
   - vol5-02 / 응용 대화 1
   - vol5-05 / 기본 대화 1
   - vol5-06 / 기본 대화 1
@@ -2403,122 +3330,210 @@
   - vol6-14 / 응용 대화 1
   - vol7-07 / 기본 대화 1
   - vol8-20 / 기본 대화 1
+- 상태: draft
+
+### klinik | [ˈklinik]
+- 품사: 명사
+- 뜻:
+  1. 클리닉·의원
+- 출처: 1곳
+  - vol1-18 / 묶음 단어 1
+- 상태: draft
 
 ### kok | /kok/
 - 품사: 조사
 - 뜻:
   1. 왜
   2. 어째서
-- 상태: draft
 - 출처: 1곳
   - vol2-10 / 응용 대화 1
+- 상태: draft
 
 ### kokoh | /ˈkokoh/
 - 품사: 형용사
 - 뜻:
   1. 견고한
   2. 튼튼한
-- 상태: draft
 - 출처: 1곳
   - vol7-20 / 응용 대화 1
+- 상태: draft
 
 ### kolaborasi | /kolaboˈrasi/
 - 품사: 명사
 - 뜻:
   1. 협업
-- 상태: draft
-- 출처: 4곳
+- 출처: 9곳
   - vol5-04 / 기본 대화 1
+  - vol5-04 / 주요 단어
+  - vol5-12 / 묶음 단어 1
   - vol5-18 / 기본 대화 1
   - vol5-18 / 응용 대화 1
+  - vol5-18 / 주요 단어
   - vol5-20 / 기본 대화 1
+  - vol5-20 / 주요 단어
+  - vol6-16 / 묶음 단어 1
+- 상태: draft
 
 ### kolam | /ˈkolam/
 - 품사: 명사
 - 뜻:
   1. 연못
   2. 수영장
-- 상태: draft
 - 출처: 2곳
   - vol2-07 / 응용 대화 1
   - vol2-08 / 기본 대화 1
+- 상태: draft
+
+### kolam renang | [ˈkolam rəˈnaŋ]
+- 품사: 명사
+- 뜻:
+  1. 수영장
+- 출처: 2곳
+  - vol1-05 / 묶음 단어 1
+  - vol2-08 / 주요 단어
+- 상태: draft
 
 ### kolom | /ˈkolom/
 - 품사: 명사
 - 뜻:
   1. 칸
   2. 열
-- 상태: draft
 - 출처: 2곳
   - vol8-06 / 응용 대화 1
   - vol8-18 / 응용 대화 1
+- 상태: draft
 
 ### koma | /ˈkoma/
 - 품사: 명사
 - 뜻:
   1. 쉼표
   2. 혼수상태
-- 상태: draft
 - 출처: 1곳
   - vol6-05 / 기본 대화 1
+- 상태: draft
 
 ### komedi | /koˈmedi/
 - 품사: 명사
 - 뜻:
   1. 코미디
-- 어원: 영어계
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
   - vol1-13 / 기본 대화 1
+  - vol1-13 / 묶음 단어 1
   - vol1-13 / 응용 대화 1
+- 상태: draft
 
 ### komentar | /koˈmentar/
 - 품사: 명사
 - 뜻:
   1. 댓글
   2. 논평
-- 상태: draft
-- 출처: 4곳
+- 출처: 6곳
   - vol4-09 / 응용 대화 1
   - vol5-12 / 응용 대화 1
+  - vol5-12 / 주요 단어
   - vol5-15 / 기본 대화 1
+  - vol5-15 / 주요 단어
   - vol7-02 / 응용 대화 1
+- 상태: draft
+
+### komisi | [koˈmisi]
+- 품사: 명사
+- 뜻:
+  1. 수수료
+- 출처: 1곳
+  - vol6-17 / 묶음 단어 1
+- 상태: draft
 
 ### komitmen | /komitˈmən/
 - 품사: 명사
 - 뜻:
   1. 약속
   2. 헌신
-- 상태: draft
-- 출처: 3곳
+- 출처: 7곳
+  - vol5-10 / 묶음 단어 1
+  - vol6-04 / 묶음 단어 2
   - vol6-10 / 기본 대화 1
+  - vol6-15 / 묶음 단어 1
   - vol7-20 / 기본 대화 1
   - vol7-20 / 응용 대화 1
+  - vol7-20 / 주요 단어
+- 상태: draft
+
+### komitmen bersama | [komitˈmɛn bərˈsama]
+- 품사: 명사구
+- 뜻:
+  1. 공동 약속
+- 출처: 1곳
+  - vol4-20 / 묶음 단어 2
+- 상태: draft
+
+### komitmen pembelian | [komitˈmən pəmbeˈlian]
+- 품사: 명사
+- 뜻:
+  1. 구매 약정
+- 출처: 1곳
+  - vol6-10 / 주요 단어
+- 상태: draft
 
 ### kompensasi | /kompənˈsasi/
 - 품사: 명사
 - 뜻:
   1. 보상
-- 상태: draft
-- 출처: 2곳
+- 출처: 6곳
+  - vol2-18 / 주요 단어
   - vol5-02 / 응용 대화 1
+  - vol5-02 / 주요 단어
   - vol6-04 / 응용 대화 1
+  - vol6-04 / 주요 단어
+  - vol6-12 / 묶음 단어 1
+- 상태: draft
 
 ### kompetitif | /kompəˈtitif/
 - 품사: 형용사
 - 뜻:
   1. 경쟁력 있는
-- 어원: kompetisi
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol6-14 / 기본 대화 1
+  - vol6-14 / 주요 단어
+- 상태: draft
+
+### komplain | [komˈplain]
+- 품사: 동사
+- 뜻:
+  1. 항의하다·클레임을 걸다
+- 출처: 1곳
+  - vol1-17 / 묶음 단어 2
+- 상태: draft
+
+### kompleks | [ˈkomplɛks]
+- 품사: 명사
+- 뜻:
+  1. 단지
+- 출처: 1곳
+  - vol3-10 / 묶음 단어 1
+- 상태: draft
+
+### kompromi | [komˈpromi]
+- 품사: 명사
+- 뜻:
+  1. 타협
+- 출처: 9곳
+  - vol3-19 / 묶음 단어 1
+  - vol5-05 / 묶음 단어 2
+  - vol5-13 / 묶음 단어 1
+  - vol5-19 / 주요 단어
+  - vol6-01 / 묶음 단어 1
+  - vol6-20 / 묶음 단어 1
+  - vol7-03 / 묶음 단어 2
+  - vol7-07 / 묶음 단어 1
+  - vol7-16 / 주요 단어
+- 상태: draft
 
 ### komunikasi | /komuniˈkasi/
 - 품사: 명사
 - 뜻:
   1. 의사소통
   2. 연락
-- 상태: draft
 - 출처: 6곳
   - vol4-13 / 기본 대화 1
   - vol4-16 / 응용 대화 1
@@ -2526,235 +3541,334 @@
   - vol4-19 / 응용 대화 1
   - vol5-01 / 기본 대화 1
   - vol5-09 / 기본 대화 1
+- 상태: draft
 
 ### kondisi | /konˈdisi/
 - 품사: 명사
 - 뜻:
   1. 조건
   2. 상황
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol3-18 / 응용 대화 1
+  - vol6-01 / 묶음 단어 1
+- 상태: draft
 
 ### kondisinya | /kondiˈsiɲa/
 - 품사: 명사
 - 뜻:
   1. 그 상태
-- 원형: kondisi
-- 상태: draft
 - 출처: 1곳
   - vol3-20 / 기본 대화 1
+- 상태: draft
 
 ### koneksi | /koˈnəksi/
 - 품사: 명사
 - 뜻:
   1. 연결
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
+  - vol3-03 / 묶음 단어 1
   - vol4-02 / 응용 대화 1
   - vol8-01 / 응용 대화 1
+- 상태: draft
 
 ### konferensi | /konfəˈrɛnsi/
 - 품사: 명사
 - 뜻:
   1. 회의
   2. 학회
-- 상태: draft
 - 출처: 1곳
   - vol4-15 / 응용 대화 1
+- 상태: draft
 
 ### konfigurasi | /konfiɡuˈrasi/
 - 품사: 명사
 - 뜻:
   1. 설정
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol4-15 / 응용 대화 1
+  - vol4-15 / 주요 단어
+- 상태: draft
 
 ### konfirmasi | /kɔnfɪrˈmasi/
 - 품사: 동사
 - 뜻:
   1. 확인하다
-- 어원: 네덜란드어계
-- 상태: draft
-- 출처: 8곳
+- 출처: 16곳
+  - vol1-02 / 묶음 단어 2
   - vol2-07 / 기본 대화 1
+  - vol2-16 / 묶음 단어 2
+  - vol3-03 / 묶음 단어 2
+  - vol3-04 / 묶음 단어 2
   - vol3-09 / 응용 대화 1
   - vol4-11 / 응용 대화 1
+  - vol4-17 / 주요 단어
   - vol5-02 / 응용 대화 1
+  - vol5-06 / 묶음 단어 2
   - vol6-04 / 기본 대화 1
+  - vol6-04 / 주요 단어
   - vol6-15 / 응용 대화 1
+  - vol6-15 / 주요 단어
   - vol6-17 / 응용 대화 1
   - vol6-18 / 응용 대화 1
+- 상태: draft
+
+### konflik | [ˈkonflik]
+- 품사: 명사
+- 뜻:
+  1. 갈등
+- 출처: 5곳
+  - vol3-19 / 주요 단어
+  - vol5-05 / 묶음 단어 1
+  - vol5-19 / 주요 단어
+  - vol7-03 / 묶음 단어 1
+  - vol7-03 / 주요 단어
+- 상태: draft
+
+### konsekuensi | [konseˈkuɛnsi]
+- 품사: 명사
+- 뜻:
+  1. 결과, 영향
+- 출처: 1곳
+  - vol5-02 / 묶음 단어 1
+- 상태: draft
 
 ### konsepnya | /konˈsɛpɲa/
 - 품사: 명사
 - 뜻:
   1. 그 개념
-- 원형: konsep
-- 상태: draft
 - 출처: 2곳
   - vol6-15 / 응용 대화 1
   - vol6-17 / 응용 대화 1
+- 상태: draft
+
+### konsesi | [konˈsɛsi]
+- 품사: 명사
+- 뜻:
+  1. 양보
+- 출처: 2곳
+  - vol6-01 / 묶음 단어 1
+  - vol6-20 / 묶음 단어 1
+- 상태: draft
 
 ### konsisten | /konˈsistɛn/
 - 품사: 형용사
 - 뜻:
   1. 일관된
-- 상태: draft
-- 출처: 2곳
+- 출처: 4곳
   - vol4-10 / 응용 대화 1
+  - vol4-10 / 주요 단어
   - vol7-19 / 기본 대화 1
+  - vol7-19 / 주요 단어
+- 상태: draft
 
 ### kontak | /ˈkontak/
 - 품사: 명사
 - 뜻:
   1. 연락처
-- 상태: draft
-- 출처: 3곳
+- 출처: 5곳
   - vol5-09 / 기본 대화 1
+  - vol5-09 / 묶음 단어 1
   - vol8-16 / 응용 대화 1
+  - vol8-16 / 주요 단어
   - vol8-19 / 기본 대화 1
+- 상태: draft
+
+### kontak mata | [ˈkontak ˈmata]
+- 품사: 명사
+- 뜻:
+  1. 눈 맞춤
+- 출처: 1곳
+  - vol8-19 / 주요 단어
+- 상태: draft
 
 ### konten | /ˈkontɛn/
 - 품사: 명사
 - 뜻:
   1. 콘텐츠
   2. 내용
-- 상태: draft
 - 출처: 1곳
   - vol6-16 / 응용 대화 1
+- 상태: draft
+
+### kontinjensi | [kontinˈdʒənsi]
+- 품사: 명사
+- 뜻:
+  1. 비상 대비, 우발 상황
+- 출처: 1곳
+  - vol5-17 / 묶음 단어 1
+- 상태: draft
 
 ### kontrak | /ˈkontrak/
 - 품사: 명사
 - 뜻:
   1. 계약
-- 상태: draft
-- 출처: 18곳
+- 출처: 25곳
   - vol3-01 / 기본 대화 1
   - vol3-01 / 응용 대화 1
+  - vol3-01 / 주요 단어
   - vol3-20 / 기본 대화 1
   - vol3-20 / 응용 대화 1
+  - vol3-20 / 주요 단어
   - vol4-11 / 기본 대화 1
   - vol4-11 / 응용 대화 1
+  - vol4-11 / 주요 단어
   - vol5-04 / 응용 대화 1
+  - vol5-14 / 주요 단어
   - vol6-05 / 기본 대화 1
   - vol6-07 / 기본 대화 1
+  - vol6-07 / 주요 단어
   - vol6-09 / 응용 대화 1
   - vol6-12 / 기본 대화 1
   - vol6-12 / 응용 대화 1
   - vol6-15 / 기본 대화 1
   - vol6-15 / 응용 대화 1
+  - vol6-15 / 주요 단어
   - vol6-19 / 기본 대화 1
   - vol6-19 / 응용 대화 1
+  - vol6-19 / 주요 단어
   - vol6-20 / 응용 대화 1
   - vol7-10 / 응용 대화 1
+- 상태: draft
+
+### kontrak final | [ˈkontrak ˈfinal]
+- 품사: 명사
+- 뜻:
+  1. 최종 계약
+- 출처: 1곳
+  - vol6-19 / 묶음 단어 1
+- 상태: draft
+
+### kontrak kerja | [ˈkontrak ˈkərdʒa]
+- 품사: 명사구
+- 뜻:
+  1. 근로 계약
+- 출처: 1곳
+  - vol4-13 / 묶음 단어 1
+- 상태: draft
 
 ### kontraknya | /ˈkontrakɲa/
 - 품사: 명사
 - 뜻:
   1. 그 계약
-- 원형: kontrak
-- 상태: draft
 - 출처: 1곳
   - vol3-01 / 응용 대화 1
+- 상태: draft
+
+### kontribusi | [kontriˈbusi]
+- 품사: 명사
+- 뜻:
+  1. 기여
+- 출처: 1곳
+  - vol5-18 / 주요 단어
+- 상태: draft
+
+### kontrol | [ˈkontrol]
+- 품사: 동사
+- 뜻:
+  1. 재진, 경과 확인
+- 출처: 1곳
+  - vol3-17 / 묶음 단어 2
+- 상태: draft
 
 ### koordinasi | /koordiˈnasi/
 - 품사: 명사
 - 뜻:
   1. 조율
   2. 협조
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol4-16 / 기본 대화 1
+  - vol4-16 / 주요 단어
+- 상태: draft
 
 ### koordinasikan | /koordiˈnasikan/
 - 품사: 동사
 - 뜻:
   1. 조율하다
   2. 협조시키다
-- 원형: koordinasi
-- 상태: draft
 - 출처: 1곳
   - vol5-03 / 기본 대화 1
+- 상태: draft
 
 ### koper | /ˈkopər/
 - 품사: 명사
 - 뜻:
   1. 여행 가방
-- 상태: draft
-- 출처: 5곳
+- 출처: 9곳
   - vol2-01 / 기본 대화 1
   - vol2-01 / 응용 대화 1
+  - vol2-01 / 주요 단어
   - vol2-05 / 기본 대화 1
+  - vol2-05 / 주요 단어
   - vol2-09 / 기본 대화 1
+  - vol2-09 / 묶음 단어 1
   - vol2-09 / 응용 대화 1
+  - vol2-20 / 주요 단어
+- 상태: draft
 
 ### kopi | /ˈkopi/
 - 품사: 명사
 - 뜻:
   1. 커피
-- 어원: 네덜란드어 koffie
-- 상태: draft
-- 출처: 2곳
+- 출처: 3곳
   - vol1-01 / 기본 대화 1
+  - vol1-01 / 주요 단어
   - vol3-12 / 응용 대화 1
+- 상태: draft
 
 ### kopinya | /ˈkopiɲa/
 - 품사: 명사
 - 뜻:
   1. 그 커피
-- 원형: kopi
-- 상태: draft
 - 출처: 1곳
   - vol1-01 / 기본 대화 1
+- 상태: draft
 
 ### korea | /koˈrea/
 - 품사: 고유명사
 - 뜻:
   1. 한국
   2. 코리아
-- 상태: draft
 - 출처: 1곳
   - vol1-08 / 기본 대화 1
+- 상태: draft
 
 ### korektif | /korɛkˈtif/
 - 품사: 형용사
 - 뜻:
   1. 교정의
   2. 시정의
-- 상태: draft
 - 출처: 1곳
   - vol6-06 / 응용 대화 1
+- 상태: draft
 
 ### korsleting | /korsˈlɛtiŋ/
 - 품사: 명사
 - 뜻:
   1. 합선
   2. 누전
-- 상태: draft
 - 출처: 1곳
   - vol3-08 / 응용 대화 1
+- 상태: draft
 
 ### kosong | /ˈkosoŋ/
 - 품사: 형용사
 - 뜻:
   1. 비어 있는
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 3곳
+- 출처: 5곳
+  - vol1-13 / 묶음 단어 2
   - vol1-15 / 기본 대화 1
+  - vol1-15 / 주요 단어
   - vol3-20 / 기본 대화 1
   - vol7-17 / 응용 대화 1
+- 상태: draft
 
 ### kota | /ˈkota/
 - 품사: 명사
 - 뜻:
   1. 도시
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 8곳
+- 출처: 9곳
   - vol1-04 / 기본 대화 1
+  - vol1-12 / 묶음 단어 1
   - vol2-06 / 기본 대화 1
   - vol2-16 / 기본 대화 1
   - vol3-04 / 기본 대화 1
@@ -2762,23 +3876,24 @@
   - vol6-16 / 기본 대화 1
   - vol7-15 / 응용 대화 1
   - vol8-02 / 응용 대화 1
+- 상태: draft
 
 ### kotak | /ˈkotak/
 - 품사: 명사
 - 뜻:
   1. 상자
   2. 박스
-- 상태: draft
 - 출처: 1곳
   - vol3-07 / 응용 대화 1
+- 상태: draft
 
 ### kotor | /ˈkotor/
 - 품사: 형용사
 - 뜻:
   1. 더러운
-- 상태: draft
 - 출처: 1곳
   - vol6-17 / 기본 대화 1
+- 상태: draft
 
 ### kredit | /ˈkrɛdit/
 - 품사: 명사
@@ -2786,55 +3901,107 @@
   1. 신용
   2. 대출
   3. 학점
-- 상태: draft
 - 출처: 1곳
   - vol2-09 / 기본 대화 1
+- 상태: draft
 
 ### kriteria | /kriteˈria/
 - 품사: 명사
 - 뜻:
   1. 기준
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol6-05 / 기본 대화 1
+  - vol6-05 / 주요 단어
+- 상태: draft
 
 ### kritik | /ˈkritik/
 - 품사: 명사
 - 뜻:
   1. 비판
-- 상태: draft
-- 출처: 2곳
+- 출처: 7곳
+  - vol4-10 / 묶음 단어 1
+  - vol7-09 / 묶음 단어 1
+  - vol7-09 / 주요 단어
   - vol8-11 / 기본 대화 1
   - vol8-11 / 응용 대화 1
+  - vol8-11 / 주요 단어
+  - vol8-17 / 주요 단어
+- 상태: draft
+
+### kritik membangun | [ˈkritik məmˈbaŋun]
+- 품사: 구
+- 뜻:
+  1. 건설적 비판
+- 출처: 2곳
+  - vol8-11 / 묶음 단어 1
+  - vol8-17 / 묶음 단어 1
+- 상태: draft
+
+### kritis | [ˈkritis]
+- 품사: 형용사
+- 뜻:
+  1. 위기의, 중대한
+- 출처: 1곳
+  - vol5-17 / 묶음 단어 1
+- 상태: draft
+
+### ktp | [kaˈtepe]
+- 품사: 명사
+- 뜻:
+  1. 신분증
+- 출처: 1곳
+  - vol3-06 / 묶음 단어 1
+- 상태: draft
+
+### kuah | [ˈkuah]
+- 품사: 명사
+- 뜻:
+  1. 국물
+- 출처: 1곳
+  - vol1-14 / 묶음 단어 1
+- 상태: draft
 
 ### kualitas | /kualiˈtas/
 - 품사: 명사
 - 뜻:
   1. 품질
-- 어원: 영어계
-- 상태: draft
-- 출처: 1곳
+- 출처: 8곳
+  - vol1-06 / 묶음 단어 1
+  - vol5-12 / 묶음 단어 1
+  - vol5-14 / 주요 단어
+  - vol6-05 / 묶음 단어 1
   - vol6-06 / 기본 대화 1
+  - vol6-06 / 주요 단어
+  - vol6-14 / 묶음 단어 1
+  - vol8-14 / 주요 단어
+- 상태: draft
 
 ### kualitasnya | /kualiˈtasɲa/
 - 품사: 명사
 - 뜻:
   1. 그 품질
-- 원형: kualitas
-- 상태: draft
 - 출처: 2곳
   - vol5-17 / 응용 대화 1
   - vol8-14 / 응용 대화 1
+- 상태: draft
+
+### kuantitas | [kuantiˈtas]
+- 품사: 명사
+- 뜻:
+  1. 수량
+- 출처: 1곳
+  - vol6-09 / 묶음 단어 1
+- 상태: draft
 
 ### kuartal | /kuˈartal/
 - 품사: 명사
 - 뜻:
   1. 분기
-- 상태: draft
-- 출처: 15곳
+- 출처: 16곳
   - vol4-18 / 응용 대화 1
   - vol4-20 / 기본 대화 1
   - vol4-20 / 응용 대화 1
+  - vol4-20 / 주요 단어
   - vol5-10 / 기본 대화 1
   - vol5-10 / 응용 대화 1
   - vol5-13 / 기본 대화 1
@@ -2847,13 +4014,13 @@
   - vol8-02 / 기본 대화 1
   - vol8-03 / 응용 대화 1
   - vol8-04 / 기본 대화 1
+- 상태: draft
 
 ### kuat | /kuˈat/
 - 품사: 형용사
 - 뜻:
   1. 강한
   2. 힘센
-- 상태: draft
 - 출처: 9곳
   - vol4-13 / 기본 대화 1
   - vol7-09 / 응용 대화 1
@@ -2864,120 +4031,133 @@
   - vol8-15 / 응용 대화 1
   - vol8-16 / 기본 대화 1
   - vol8-19 / 응용 대화 1
+- 상태: draft
 
 ### kue | /ˈkue/
 - 품사: 명사
 - 뜻:
   1. 과자
   2. 케이크
-- 상태: draft
 - 출처: 1곳
   - vol3-10 / 기본 대화 1
+- 상태: draft
 
 ### kuitansi | /kuiˈtansi/
 - 품사: 명사
 - 뜻:
   1. 영수증
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol6-08 / 응용 대화 1
+  - vol6-08 / 주요 단어
+- 상태: draft
 
 ### kuliah | /kuˈliah/
 - 품사: 명사
 - 뜻:
   1. 대학 강의
   2. 수업
-- 상태: draft
 - 출처: 1곳
   - vol1-09 / 기본 대화 1
+- 상태: draft
 
 ### kuliner | /kuliˈnɛr/
 - 품사: 명사
 - 뜻:
   1. 요리
   2. 미식
-- 상태: draft
 - 출처: 1곳
   - vol3-15 / 기본 대화 1
+- 상태: draft
 
 ### kulit | /ˈkulit/
 - 품사: 명사
 - 뜻:
   1. 피부
   2. 껍질
-- 상태: draft
 - 출처: 1곳
   - vol3-15 / 응용 대화 1
+- 상태: draft
 
 ### kulkas | /ˈkulkas/
 - 품사: 명사
 - 뜻:
   1. 냉장고
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol3-02 / 기본 대화 1
+  - vol3-02 / 주요 단어
+- 상태: draft
 
 ### kumpulkan | /kumˈpulkan/
 - 품사: 동사
 - 뜻:
   1. 모으다
   2. 수집하다
-- 원형: kumpul
-- 상태: draft
 - 출처: 1곳
   - vol5-09 / 기본 대화 1
+- 상태: draft
 
 ### kunci | /ˈkuntʃi/
 - 품사: 명사
 - 뜻:
   1. 열쇠
-- 어원: 인도네시아어
-- 상태: draft
-- 출처: 1곳
+- 출처: 4곳
+  - vol1-05 / 주요 단어
   - vol2-07 / 기본 대화 1
+  - vol2-13 / 묶음 단어 2
+  - vol3-09 / 묶음 단어 1
+- 상태: draft
+
+### kunci kamar | [ˈkuntʃi ˈkamar]
+- 품사: 명사구
+- 뜻:
+  1. 객실 열쇠
+- 출처: 1곳
+  - vol2-07 / 주요 단어
+- 상태: draft
 
 ### kunjungan | /kunˈdʒuŋan/
 - 품사: 명사
 - 뜻:
   1. 방문
-- 어원: kunjung
-- 상태: draft
-- 출처: 2곳
+- 출처: 4곳
   - vol2-04 / 기본 대화 1
+  - vol2-04 / 주요 단어
+  - vol3-03 / 묶음 단어 2
   - vol3-17 / 기본 대화 1
+- 상태: draft
 
 ### kuota | /kwoˈta/
 - 품사: 명사
 - 뜻:
   1. 데이터 할당량
-- 상태: draft
-- 출처: 1곳
+- 출처: 3곳
   - vol3-04 / 응용 대화 1
+  - vol3-04 / 주요 단어
+  - vol6-10 / 묶음 단어 1
+- 상태: draft
 
 ### kuotanya | /kwoˈtaɲa/
 - 품사: 명사
 - 뜻:
   1. 그 할당량
-- 원형: kuota
-- 상태: draft
 - 출처: 1곳
   - vol3-04 / 기본 대화 1
+- 상태: draft
 
 ### kupon | /ˈkupon/
 - 품사: 명사
 - 뜻:
   1. 쿠폰
   2. 상품권
-- 상태: draft
 - 출처: 1곳
   - vol2-18 / 기본 대화 1
+- 상태: draft
 
 ### kurang | /ˈkuraŋ/
 - 품사: 형용사
 - 뜻:
   1. 부족한
   2. 덜
-- 상태: draft
 - 출처: 13곳
   - vol1-06 / 응용 대화 1
   - vol1-13 / 기본 대화 1
@@ -2992,84 +4172,92 @@
   - vol8-05 / 기본 대화 1
   - vol8-12 / 응용 대화 1
   - vol8-19 / 기본 대화 1
+- 상태: draft
 
 ### kurangi | /kuˈraŋi/
 - 품사: 동사
 - 뜻:
   1. 줄이다
   2. 감소시키다
-- 원형: kurang
-- 상태: draft
 - 출처: 2곳
   - vol6-02 / 응용 대화 1
   - vol8-17 / 기본 대화 1
+- 상태: draft
 
 ### kurir | /ˈkurir/
 - 품사: 명사
 - 뜻:
   1. 택배 기사
-- 상태: draft
-- 출처: 3곳
+- 출처: 6곳
+  - vol3-18 / 주요 단어
   - vol4-04 / 기본 대화 1
   - vol4-04 / 응용 대화 1
+  - vol4-04 / 주요 단어
+  - vol6-04 / 묶음 단어 1
   - vol7-15 / 응용 대화 1
+- 상태: draft
 
 ### kurs | /ˈkurs/
 - 품사: 명사
 - 뜻:
   1. 환율
-- 어원: 네덜란드어계
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
   - vol1-08 / 기본 대화 1
+  - vol1-08 / 주요 단어
+- 상태: draft
 
 ### kursi | /ˈkursi/
 - 품사: 명사
 - 뜻:
   1. 의자
-- 어원: 아랍어 kursī
-- 상태: draft
-- 출처: 5곳
+- 출처: 11곳
   - vol1-02 / 응용 대화 1
+  - vol1-02 / 주요 단어
   - vol1-13 / 응용 대화 1
+  - vol1-13 / 주요 단어
   - vol2-01 / 기본 대화 1
   - vol2-01 / 응용 대화 1
+  - vol2-01 / 주요 단어
+  - vol2-12 / 묶음 단어 2
   - vol2-12 / 응용 대화 1
+  - vol2-12 / 주요 단어
+  - vol3-13 / 묶음 단어 1
+- 상태: draft
 
 ### kursinya | /ˈkursiɲa/
 - 품사: 명사
 - 뜻:
   1. 그 의자
-- 원형: kursi
-- 상태: draft
 - 출처: 1곳
   - vol2-12 / 응용 대화 1
+- 상태: draft
 
 ### kursnya | /ˈkursɲa/
 - 품사: 명사
 - 뜻:
   1. 그 환율
-- 원형: kurs
-- 상태: draft
 - 출처: 2곳
   - vol1-08 / 기본 대화 1
   - vol1-08 / 응용 대화 1
+- 상태: draft
 
 ### kursus | /ˈkursus/
 - 품사: 명사
 - 뜻:
   1. 학원
   2. 강좌
-- 상태: draft
-- 출처: 1곳
+- 출처: 2곳
+  - vol3-16 / 묶음 단어 1
   - vol3-16 / 응용 대화 1
+- 상태: draft
 
 ### kuta | /ˈkuta/
 - 품사: 고유명사
 - 뜻:
   1. 쿠타(발리 지역)
-- 상태: draft
 - 출처: 3곳
   - vol2-04 / 기본 대화 1
   - vol2-10 / 기본 대화 1
   - vol2-10 / 응용 대화 1
+- 상태: draft
+
