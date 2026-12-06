@@ -736,6 +736,15 @@
   - vol2-08 / 묶음 단어 1
 - 상태: draft
 
+### layanan purna jual | [laˈyanan ˈpurna ˈdʒual]
+- 품사: 명사구
+- 뜻:
+  1. 사후 서비스, 애프터서비스
+- 출처: 2곳
+  - vol6-03 / 기본 대화 1
+  - vol6-13 / 응용 대화 1
+- 상태: draft
+
 ### layar | /ˈlajar/
 - 품사: 명사
 - 뜻:
