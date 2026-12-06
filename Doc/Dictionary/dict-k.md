@@ -1878,10 +1878,10 @@
   - vol6-10 / 기본 대화 1
 - 상태: draft
 
-### kemungkinan ditanyakan | [kəmuŋˈkinan ditaˈnjakan]
+### kemungkinan besar ditanyakan | [kəmuŋˈkinan bəˈsar ditaˈnjakan]
 - 품사: 구
 - 뜻:
-  1. 질문될 가능성
+  1. 질문으로 나올 가능성이 크다
 - 출처: 1곳
   - vol8-07 / 묶음 단어 1
 - 상태: draft
